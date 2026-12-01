@@ -1,0 +1,16 @@
+{
+ "generated_utc": "2026-11-24",
+ "note": "倾角与平均高度取自 2026-11-24 CelesTrak 实时 TLE（平均高度=半长轴-地球赤道半径）。目录名为 CelesTrak 匿名编号，中文星名依据发射批次与官方报道映射，01A/01B 逐星对应为批次级证据（2023-069A/B）。天线精确坐标两校均不公开，三站均按校区公开坐标设站。",
+ "satellites": [
+  {"norad": "56731", "name_cn": "澳门科学一号 01A", "name_catalog": "OBJECT A", "launch": "2023-069A", "school": "澳科大", "incl_deg": 40.9959, "alt_km": 447.1},
+  {"norad": "56732", "name_cn": "澳门科学一号 01B", "name_catalog": "OBJECT B", "launch": "2023-069B", "school": "澳科大", "incl_deg": 41.0087, "alt_km": 530.7},
+  {"norad": "49316", "name_cn": "北航亚太一号", "name_catalog": "OBJECT B", "launch": "2021-091B", "school": "北航", "incl_deg": 97.4427, "alt_km": 512.6}
+ ],
+ "stations": [
+  {"name": "澳科大", "lat": 22.1526, "lon": 113.5680, "alt_m": 10.0, "virtual": false, "note": "校园内建有卫星地面站（R座屋面），坐标为校区级"},
+  {"name": "北航杭州", "lat": 30.3642, "lon": 119.9724, "alt_m": 10.0, "virtual": true, "note": "杭州校区无测控站，虚拟设站"},
+  {"name": "北航学院路", "lat": 39.9809, "lon": 116.3410, "alt_m": 10.0, "virtual": false, "note": "APSCO 大学生小卫星地面测控中心（2018），坐标为校区级"}
+ ],
+ "min_elev_deg": 10.0,
+ "switch_gap_min": 2.0
+}

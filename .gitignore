@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+refresh_runs/
+backups/
+*.log
