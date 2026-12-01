@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-01T00:18:14Z",
- "arcs_generated_utc": "2026-12-01T00:18:14Z",
- "conflicts_generated_utc": "2026-12-01T00:18:14Z",
+ "generated_utc": "2026-12-01T00:26:06Z",
+ "arcs_generated_utc": "2026-12-01T00:26:05Z",
+ "conflicts_generated_utc": "2026-12-01T00:26:05Z",
  "switch_gap_min": 2.0,
  "score_rule": "demand_rare",
  "assignments": [

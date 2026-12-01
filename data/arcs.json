@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T00:18:14Z",
+ "generated_utc": "2026-12-01T00:26:05Z",
  "config": "satellites.json",
  "scenario": "两校三星基线",
  "window_start_utc": "2026-12-01T00:00:00Z",
@@ -10,21 +10,21 @@
  "tle": {
   "56731": {
    "from_cache": false,
-   "fetched_utc": "2026-12-01T00:18:06Z",
+   "fetched_utc": "2026-12-01T00:25:48Z",
    "tle_epoch_utc": "2026-11-30T12:35:29Z",
    "cache_age_h": 0.0,
    "epoch_age_d": 0.49
   },
   "56732": {
    "from_cache": false,
-   "fetched_utc": "2026-12-01T00:18:07Z",
+   "fetched_utc": "2026-12-01T00:25:49Z",
    "tle_epoch_utc": "2026-11-30T19:49:11Z",
    "cache_age_h": 0.0,
    "epoch_age_d": 0.19
   },
   "49316": {
    "from_cache": false,
-   "fetched_utc": "2026-12-01T00:18:08Z",
+   "fetched_utc": "2026-12-01T00:25:49Z",
    "tle_epoch_utc": "2026-11-30T21:01:10Z",
    "cache_age_h": 0.0,
    "epoch_age_d": 0.14
