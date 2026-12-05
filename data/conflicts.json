@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-04T17:55:47Z",
- "arcs_generated_utc": "2026-12-04T17:55:47Z",
+ "generated_utc": "2026-12-05T00:55:59Z",
+ "arcs_generated_utc": "2026-12-05T00:55:59Z",
  "switch_gap_min": 2.0,
  "counts": {
   "total": 7,
@@ -13,13 +13,13 @@
    "北航杭州": 4,
    "北航学院路": 2
   },
-  "arcs_total": 275
+  "arcs_total": 280
  },
  "conflicts": [
   {
    "station": "澳科大",
    "arc_a": 28,
-   "arc_b": 231,
+   "arc_b": 233,
    "type": "gap",
    "detail_min": 0.7,
    "same_satellite": false
@@ -27,7 +27,7 @@
   {
    "station": "北航杭州",
    "arc_a": 29,
-   "arc_b": 139,
+   "arc_b": 141,
    "type": "overlap",
    "detail_min": -5.5,
    "same_satellite": false
@@ -35,7 +35,7 @@
   {
    "station": "北航杭州",
    "arc_a": 30,
-   "arc_b": 140,
+   "arc_b": 142,
    "type": "overlap",
    "detail_min": -3.6,
    "same_satellite": false
@@ -43,7 +43,7 @@
   {
    "station": "北航杭州",
    "arc_a": 31,
-   "arc_b": 141,
+   "arc_b": 143,
    "type": "overlap",
    "detail_min": -1.5,
    "same_satellite": false
@@ -51,7 +51,7 @@
   {
    "station": "北航杭州",
    "arc_a": 70,
-   "arc_b": 252,
+   "arc_b": 255,
    "type": "gap",
    "detail_min": 0.5,
    "same_satellite": false
@@ -59,7 +59,7 @@
   {
    "station": "北航学院路",
    "arc_a": 71,
-   "arc_b": 182,
+   "arc_b": 185,
    "type": "overlap",
    "detail_min": -5.9,
    "same_satellite": false
@@ -67,7 +67,7 @@
   {
    "station": "北航学院路",
    "arc_a": 72,
-   "arc_b": 183,
+   "arc_b": 186,
    "type": "overlap",
    "detail_min": -3.8,
    "same_satellite": false
