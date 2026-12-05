@@ -1,75 +1,83 @@
 {
- "generated_utc": "2026-12-05T00:55:59Z",
- "arcs_generated_utc": "2026-12-05T00:55:59Z",
+ "generated_utc": "2026-12-05T17:56:58Z",
+ "arcs_generated_utc": "2026-12-05T17:56:58Z",
  "switch_gap_min": 2.0,
  "counts": {
-  "total": 7,
+  "total": 8,
   "by_type": {
    "overlap": 5,
-   "gap": 2
+   "gap": 3
   },
   "by_station": {
    "澳科大": 1,
-   "北航杭州": 4,
+   "北航杭州": 5,
    "北航学院路": 2
   },
-  "arcs_total": 280
+  "arcs_total": 275
  },
  "conflicts": [
   {
    "station": "澳科大",
-   "arc_a": 28,
-   "arc_b": 233,
+   "arc_a": 24,
+   "arc_b": 228,
    "type": "gap",
-   "detail_min": 0.7,
+   "detail_min": 0.6,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 29,
-   "arc_b": 141,
+   "arc_a": 64,
+   "arc_b": 249,
+   "type": "gap",
+   "detail_min": 0.4,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 175,
+   "arc_b": 65,
+   "type": "gap",
+   "detail_min": 1.1,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 176,
+   "arc_b": 66,
    "type": "overlap",
-   "detail_min": -5.5,
+   "detail_min": -2.3,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 30,
-   "arc_b": 142,
+   "arc_a": 177,
+   "arc_b": 67,
    "type": "overlap",
-   "detail_min": -3.6,
+   "detail_min": -3.3,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 31,
-   "arc_b": 143,
+   "arc_a": 178,
+   "arc_b": 68,
    "type": "overlap",
    "detail_min": -1.5,
    "same_satellite": false
   },
   {
-   "station": "北航杭州",
-   "arc_a": 70,
-   "arc_b": 255,
-   "type": "gap",
-   "detail_min": 0.5,
+   "station": "北航学院路",
+   "arc_a": 211,
+   "arc_b": 101,
+   "type": "overlap",
+   "detail_min": -1.1,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 71,
-   "arc_b": 185,
+   "arc_a": 212,
+   "arc_b": 102,
    "type": "overlap",
-   "detail_min": -5.9,
-   "same_satellite": false
-  },
-  {
-   "station": "北航学院路",
-   "arc_a": 72,
-   "arc_b": 186,
-   "type": "overlap",
-   "detail_min": -3.8,
+   "detail_min": -2.5,
    "same_satellite": false
   }
  ]
