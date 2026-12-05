@@ -1,0 +1,30 @@
+{
+ "generated_utc": "2026-11-25",
+ "scenario": "扩容演示场景：两校 3 颗 + 12 颗公开在轨业务卫星",
+ "note": "后 12 颗是从 CelesTrak active 目录里挑的真实在轨业务卫星（太阳同步低轨遥感/科学卫星，名称为目录原文），用来把调度问题的规模做大；它们不属于北航或澳科大，只是「同一个地面站还可能服务的其他用户」这一演示假设。前三颗与 satellites.json 完全一致，未改动。TLE 均由 fetch_group.py 从 GROUP=active 一次拉取后写入 tle_cache/。",
+ "satellites": [
+  {"norad": "56731", "name_cn": "澳门科学一号 01A", "name_catalog": "OBJECT A", "launch": "2023-069A", "school": "澳科大", "incl_deg": 40.9959, "alt_km": 447.1, "scenario": false},
+  {"norad": "56732", "name_cn": "澳门科学一号 01B", "name_catalog": "OBJECT B", "launch": "2023-069B", "school": "澳科大", "incl_deg": 41.0087, "alt_km": 530.7, "scenario": false},
+  {"norad": "49316", "name_cn": "北航亚太一号", "name_catalog": "OBJECT B", "launch": "2021-091B", "school": "北航", "incl_deg": 97.4427, "alt_km": 512.6, "scenario": false},
+
+  {"norad": "40118", "name_cn": "GAOFEN-2", "name_catalog": "GAOFEN-2", "launch": "2014-049A", "school": "外部业务星（演示）", "incl_deg": 97.993, "alt_km": 625.9, "scenario": true},
+  {"norad": "44703", "name_cn": "GAOFEN-7", "name_catalog": "GAOFEN-7", "launch": "2019-072A", "school": "外部业务星（演示）", "incl_deg": 97.553, "alt_km": 502.2, "scenario": true},
+  {"norad": "40894", "name_cn": "GAOFEN-9 01", "name_catalog": "GAOFEN-9 01", "launch": "2015-047A", "school": "外部业务星（演示）", "incl_deg": 97.612, "alt_km": 619.5, "scenario": true},
+  {"norad": "40697", "name_cn": "SENTINEL-2A", "name_catalog": "SENTINEL-2A", "launch": "2015-028A", "school": "外部业务星（演示）", "incl_deg": 98.567, "alt_km": 789.0, "scenario": true},
+  {"norad": "42063", "name_cn": "SENTINEL-2B", "name_catalog": "SENTINEL-2B", "launch": "2017-013A", "school": "外部业务星（演示）", "incl_deg": 98.571, "alt_km": 789.0, "scenario": true},
+  {"norad": "41335", "name_cn": "SENTINEL-3A", "name_catalog": "SENTINEL-3A", "launch": "2016-011A", "school": "外部业务星（演示）", "incl_deg": 98.628, "alt_km": 802.7, "scenario": true},
+  {"norad": "39084", "name_cn": "LANDSAT 8", "name_catalog": "LANDSAT 8", "launch": "2013-008A", "school": "外部业务星（演示）", "incl_deg": 98.213, "alt_km": 702.5, "scenario": true},
+  {"norad": "49260", "name_cn": "LANDSAT 9", "name_catalog": "LANDSAT 9", "launch": "2021-088A", "school": "外部业务星（演示）", "incl_deg": 98.211, "alt_km": 702.5, "scenario": true},
+  {"norad": "25994", "name_cn": "TERRA", "name_catalog": "TERRA", "launch": "1999-068A", "school": "外部业务星（演示）", "incl_deg": 97.925, "alt_km": 689.3, "scenario": true},
+  {"norad": "27424", "name_cn": "AQUA", "name_catalog": "AQUA", "launch": "2002-022A", "school": "外部业务星（演示）", "incl_deg": 98.45, "alt_km": 685.8, "scenario": true},
+  {"norad": "35946", "name_cn": "WORLDVIEW-2", "name_catalog": "WORLDVIEW-2 (WV-2)", "launch": "2009-055A", "school": "外部业务星（演示）", "incl_deg": 98.472, "alt_km": 765.8, "scenario": true},
+  {"norad": "52151", "name_cn": "PUJIANG 2", "name_catalog": "PUJIANG 2 (PJ-2)", "launch": "2022-031B", "school": "外部业务星（演示）", "incl_deg": 97.857, "alt_km": 584.0, "scenario": true}
+ ],
+ "stations": [
+  {"name": "澳科大", "lat": 22.1526, "lon": 113.5680, "alt_m": 10.0, "virtual": false, "note": "校园内建有卫星地面站（R座屋面），坐标为校区级"},
+  {"name": "北航杭州", "lat": 30.3642, "lon": 119.9724, "alt_m": 10.0, "virtual": true, "note": "杭州校区无测控站，虚拟设站"},
+  {"name": "北航学院路", "lat": 39.9809, "lon": 116.3410, "alt_m": 10.0, "virtual": false, "note": "APSCO 大学生小卫星地面测控中心（2018），坐标为校区级"}
+ ],
+ "min_elev_deg": 10.0,
+ "switch_gap_min": 2.0
+}

@@ -33,6 +33,16 @@ jobs:
         run: python verify_conflicts.py --arcs data/arcs.json --config satellites.json --conflicts data/conflicts.json --demand data/demand.json
       - name: Verify schedule
         run: python verify_schedule.py --arcs data/arcs.json --conflicts data/conflicts.json --demand data/demand.json --schedule data/schedule.json
+      - name: Generate expansion arcs
+        run: python arcs.py --refresh --days 7 --config satellites-scenario.json --cache-dir data/tle_cache --out data/scenario/arcs.json
+      - name: Generate expansion conflicts and demand
+        run: python conflicts.py --arcs data/scenario/arcs.json --config satellites-scenario.json --out data/scenario/conflicts.json --demand-out data/scenario/demand.json
+      - name: Generate expansion schedule
+        run: python schedule.py --arcs data/scenario/arcs.json --conflicts data/scenario/conflicts.json --demand data/scenario/demand.json --out data/scenario/schedule.json
+      - name: Verify expansion conflicts and demand
+        run: python verify_conflicts.py --arcs data/scenario/arcs.json --config satellites-scenario.json --conflicts data/scenario/conflicts.json --demand data/scenario/demand.json
+      - name: Verify expansion schedule
+        run: python verify_schedule.py --arcs data/scenario/arcs.json --conflicts data/scenario/conflicts.json --demand data/scenario/demand.json --schedule data/scenario/schedule.json
       - name: Check dataset contract
         run: python ci_check.py
       - name: Commit updated data
