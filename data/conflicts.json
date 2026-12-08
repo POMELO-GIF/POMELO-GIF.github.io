@@ -1,81 +1,89 @@
 {
- "generated_utc": "2026-12-08T07:40:27Z",
- "arcs_generated_utc": "2026-12-08T07:40:27Z",
+ "generated_utc": "2026-12-08T20:23:41Z",
+ "arcs_generated_utc": "2026-12-08T20:23:41Z",
  "switch_gap_min": 2.0,
  "counts": {
-  "total": 8,
+  "total": 9,
   "by_type": {
    "overlap": 5,
-   "gap": 3
+   "gap": 4
   },
   "by_station": {
-   "澳科大": 1,
+   "澳科大": 2,
    "北航杭州": 5,
    "北航学院路": 2
   },
-  "arcs_total": 284
+  "arcs_total": 279
  },
  "conflicts": [
   {
    "station": "澳科大",
-   "arc_a": 14,
-   "arc_b": 229,
+   "arc_a": 12,
+   "arc_b": 221,
    "type": "gap",
    "detail_min": 0.6,
    "same_satellite": false
   },
   {
-   "station": "北航杭州",
-   "arc_a": 49,
-   "arc_b": 249,
+   "station": "澳科大",
+   "arc_a": 28,
+   "arc_b": 231,
    "type": "gap",
-   "detail_min": 0.3,
+   "detail_min": 0.2,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 163,
-   "arc_b": 50,
+   "arc_a": 46,
+   "arc_b": 242,
+   "type": "gap",
+   "detail_min": 0.4,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 157,
+   "arc_b": 47,
    "type": "gap",
    "detail_min": 1.1,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 164,
-   "arc_b": 51,
+   "arc_a": 158,
+   "arc_b": 48,
    "type": "overlap",
    "detail_min": -2.3,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 165,
-   "arc_b": 52,
+   "arc_a": 159,
+   "arc_b": 49,
    "type": "overlap",
    "detail_min": -3.3,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 166,
-   "arc_b": 53,
+   "arc_a": 160,
+   "arc_b": 50,
    "type": "overlap",
    "detail_min": -1.5,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 203,
-   "arc_b": 91,
+   "arc_a": 197,
+   "arc_b": 86,
    "type": "overlap",
    "detail_min": -1.1,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 204,
-   "arc_b": 92,
+   "arc_a": 198,
+   "arc_b": 87,
    "type": "overlap",
    "detail_min": -2.5,
    "same_satellite": false
