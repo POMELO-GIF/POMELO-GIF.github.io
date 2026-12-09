@@ -1,91 +1,147 @@
 {
- "generated_utc": "2026-12-08T20:23:41Z",
- "arcs_generated_utc": "2026-12-08T20:23:41Z",
+ "generated_utc": "2026-12-09T05:41:06Z",
+ "arcs_generated_utc": "2026-12-09T05:41:06Z",
  "switch_gap_min": 2.0,
  "counts": {
-  "total": 9,
+  "total": 16,
   "by_type": {
-   "overlap": 5,
-   "gap": 4
+   "overlap": 10,
+   "gap": 6
   },
   "by_station": {
    "澳科大": 2,
-   "北航杭州": 5,
-   "北航学院路": 2
+   "北航杭州": 9,
+   "北航学院路": 5
   },
-  "arcs_total": 279
+  "arcs_total": 285
  },
  "conflicts": [
   {
    "station": "澳科大",
-   "arc_a": 12,
-   "arc_b": 221,
+   "arc_a": 10,
+   "arc_b": 228,
    "type": "gap",
    "detail_min": 0.6,
    "same_satellite": false
   },
   {
    "station": "澳科大",
-   "arc_a": 28,
-   "arc_b": 231,
+   "arc_a": 26,
+   "arc_b": 238,
    "type": "gap",
-   "detail_min": 0.2,
+   "detail_min": 0.1,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 46,
-   "arc_b": 242,
+   "arc_a": 44,
+   "arc_b": 248,
    "type": "gap",
-   "detail_min": 0.4,
+   "detail_min": 0.3,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 157,
-   "arc_b": 47,
+   "arc_a": 158,
+   "arc_b": 45,
    "type": "gap",
    "detail_min": 1.1,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 158,
-   "arc_b": 48,
+   "arc_a": 159,
+   "arc_b": 46,
    "type": "overlap",
    "detail_min": -2.3,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 159,
-   "arc_b": 49,
+   "arc_a": 160,
+   "arc_b": 47,
    "type": "overlap",
    "detail_min": -3.3,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 160,
-   "arc_b": 50,
+   "arc_a": 161,
+   "arc_b": 48,
    "type": "overlap",
    "detail_min": -1.5,
    "same_satellite": false
   },
   {
+   "station": "北航杭州",
+   "arc_a": 182,
+   "arc_b": 69,
+   "type": "overlap",
+   "detail_min": -5.7,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 70,
+   "arc_b": 183,
+   "type": "overlap",
+   "detail_min": -2.4,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 71,
+   "arc_b": 184,
+   "type": "overlap",
+   "detail_min": -0.4,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 72,
+   "arc_b": 185,
+   "type": "gap",
+   "detail_min": 1.6,
+   "same_satellite": false
+  },
+  {
    "station": "北航学院路",
-   "arc_a": 197,
-   "arc_b": 86,
+   "arc_a": 200,
+   "arc_b": 87,
    "type": "overlap",
    "detail_min": -1.1,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 198,
-   "arc_b": 87,
+   "arc_a": 201,
+   "arc_b": 88,
    "type": "overlap",
    "detail_min": -2.5,
+   "same_satellite": false
+  },
+  {
+   "station": "北航学院路",
+   "arc_a": 105,
+   "arc_b": 219,
+   "type": "overlap",
+   "detail_min": -4.3,
+   "same_satellite": false
+  },
+  {
+   "station": "北航学院路",
+   "arc_a": 106,
+   "arc_b": 220,
+   "type": "overlap",
+   "detail_min": -2.9,
+   "same_satellite": false
+  },
+  {
+   "station": "北航学院路",
+   "arc_a": 107,
+   "arc_b": 221,
+   "type": "gap",
+   "detail_min": 0.6,
    "same_satellite": false
   }
  ]
