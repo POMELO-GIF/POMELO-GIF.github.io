@@ -1,30 +1,19 @@
 {
- "generated_utc": "2026-12-13T17:35:36Z",
+ "generated_utc": "2026-12-14T07:51:51Z",
  "high_elev_deg": 30.0,
  "note": "内部文件，排班器用；前端只读 conflicts.json",
  "tasks": [
   {
    "norad": "25994",
    "satellite": "TERRA",
-   "date_utc": "2026-12-13",
-   "required": true,
-   "candidate_arcs": [],
-   "arcs_today": 2
-  },
-  {
-   "norad": "25994",
-   "satellite": "TERRA",
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    858,
-    859,
-    880,
-    881,
-    903,
-    905
+    857,
+    878,
+    901
    ],
-   "arcs_today": 7
+   "arcs_today": 4
   },
   {
    "norad": "25994",
@@ -32,9 +21,9 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    862,
-    882,
-    909
+    860,
+    879,
+    905
    ],
    "arcs_today": 11
   },
@@ -44,11 +33,11 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    863,
-    886,
-    887,
-    910,
-    912
+    861,
+    883,
+    884,
+    906,
+    908
    ],
    "arcs_today": 11
   },
@@ -58,11 +47,11 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    867,
-    868,
-    891,
-    915,
-    917
+    865,
+    866,
+    888,
+    911,
+    913
    ],
    "arcs_today": 9
   },
@@ -72,12 +61,12 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    869,
-    872,
-    892,
-    893,
-    918,
-    920
+    867,
+    870,
+    889,
+    890,
+    914,
+    916
    ],
    "arcs_today": 12
   },
@@ -87,12 +76,12 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    873,
-    874,
-    896,
-    897,
-    922,
-    923
+    871,
+    872,
+    893,
+    894,
+    918,
+    919
    ],
    "arcs_today": 7
   },
@@ -102,25 +91,25 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    878,
+    876,
+    895,
     898,
-    901,
-    925,
-    927
+    921,
+    923
    ],
    "arcs_today": 11
   },
   {
-   "norad": "27424",
-   "satellite": "AQUA",
-   "date_utc": "2026-12-13",
+   "norad": "25994",
+   "satellite": "TERRA",
+   "date_utc": "2026-12-21",
    "required": true,
    "candidate_arcs": [
-    928,
-    951,
-    974
+    877,
+    899,
+    924
    ],
-   "arcs_today": 5
+   "arcs_today": 4
   },
   {
    "norad": "27424",
@@ -128,12 +117,12 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    931,
-    932,
+    927,
+    928,
+    949,
     952,
-    955,
-    976,
-    978
+    974,
+    976
    ],
    "arcs_today": 10
   },
@@ -143,11 +132,11 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    933,
-    956,
-    957,
-    980,
-    982
+    929,
+    953,
+    954,
+    978,
+    980
    ],
    "arcs_today": 11
   },
@@ -157,11 +146,11 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    937,
-    938,
-    961,
-    984,
-    985
+    933,
+    934,
+    958,
+    982,
+    983
    ],
    "arcs_today": 9
   },
@@ -171,10 +160,10 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    942,
-    962,
-    987,
-    990
+    938,
+    959,
+    985,
+    988
    ],
    "arcs_today": 11
   },
@@ -184,12 +173,12 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    943,
-    944,
-    966,
-    967,
-    992,
-    993
+    939,
+    940,
+    963,
+    964,
+    990,
+    991
    ],
    "arcs_today": 11
   },
@@ -199,12 +188,12 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    947,
-    948,
+    943,
+    944,
+    966,
     969,
-    972,
-    995,
-    997
+    993,
+    995
    ],
    "arcs_today": 11
   },
@@ -214,11 +203,21 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    949,
-    973,
+    945,
+    970,
+    971,
+    997,
     999
    ],
-   "arcs_today": 4
+   "arcs_today": 10
+  },
+  {
+   "norad": "27424",
+   "satellite": "AQUA",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [],
+   "arcs_today": 2
   },
   {
    "norad": "35946",
@@ -227,13 +226,10 @@
    "required": true,
    "candidate_arcs": [
     1001,
-    1002,
-    1023,
-    1025,
-    1047,
-    1049
+    1024,
+    1048
    ],
-   "arcs_today": 11
+   "arcs_today": 5
   },
   {
    "norad": "35946",
@@ -241,12 +237,12 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
+    1002,
     1003,
-    1004,
+    1025,
     1026,
-    1027,
-    1050,
-    1052
+    1049,
+    1051
    ],
    "arcs_today": 9
   },
@@ -256,11 +252,11 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    1009,
-    1028,
-    1030,
-    1055,
-    1056
+    1008,
+    1027,
+    1029,
+    1054,
+    1055
    ],
    "arcs_today": 12
   },
@@ -270,12 +266,12 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
+    1009,
     1010,
-    1011,
-    1033,
-    1035,
-    1059,
-    1061
+    1032,
+    1034,
+    1058,
+    1060
    ],
    "arcs_today": 10
   },
@@ -285,11 +281,11 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    1012,
+    1011,
+    1035,
     1036,
-    1037,
-    1062,
-    1064
+    1061,
+    1063
    ],
    "arcs_today": 11
   },
@@ -299,11 +295,11 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
+    1016,
     1017,
-    1018,
-    1039,
-    1067,
-    1069
+    1038,
+    1066,
+    1068
    ],
    "arcs_today": 11
   },
@@ -313,14 +309,26 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
+    1018,
     1019,
-    1020,
+    1043,
     1044,
-    1045,
-    1070,
-    1073
+    1069,
+    1072
    ],
    "arcs_today": 10
+  },
+  {
+   "norad": "35946",
+   "satellite": "WORLDVIEW-2",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [
+    1021,
+    1045,
+    1073
+   ],
+   "arcs_today": 6
   },
   {
    "norad": "39084",
@@ -328,13 +336,10 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    712,
-    734,
-    735,
-    758,
-    760
+    733,
+    757
    ],
-   "arcs_today": 10
+   "arcs_today": 6
   },
   {
    "norad": "39084",
@@ -342,8 +347,23 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
+    714,
+    715,
+    738,
+    760,
+    762
+   ],
+   "arcs_today": 11
+  },
+  {
+   "norad": "39084",
+   "satellite": "LANDSAT 8",
+   "date_utc": "2026-12-16",
+   "required": true,
+   "candidate_arcs": [
     716,
-    717,
+    719,
+    739,
     740,
     763,
     765
@@ -353,30 +373,15 @@
   {
    "norad": "39084",
    "satellite": "LANDSAT 8",
-   "date_utc": "2026-12-16",
-   "required": true,
-   "candidate_arcs": [
-    718,
-    721,
-    741,
-    742,
-    766,
-    768
-   ],
-   "arcs_today": 11
-  },
-  {
-   "norad": "39084",
-   "satellite": "LANDSAT 8",
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    722,
-    723,
-    745,
-    746,
-    770,
-    772
+    720,
+    721,
+    743,
+    744,
+    767,
+    769
    ],
    "arcs_today": 9
   },
@@ -386,8 +391,8 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    727,
-    747
+    725,
+    745
    ],
    "arcs_today": 11
   },
@@ -397,12 +402,12 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    728,
-    729,
-    752,
-    753,
-    777,
-    779
+    726,
+    727,
+    750,
+    751,
+    774,
+    776
    ],
    "arcs_today": 10
   },
@@ -412,13 +417,25 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    733,
-    754,
-    757,
-    782,
-    784
+    731,
+    752,
+    755,
+    779,
+    781
    ],
    "arcs_today": 11
+  },
+  {
+   "norad": "39084",
+   "satellite": "LANDSAT 8",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [
+    732,
+    756,
+    782
+   ],
+   "arcs_today": 4
   },
   {
    "norad": "40118",
@@ -426,13 +443,11 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    276,
-    277,
-    297,
-    319,
-    321
+    279,
+    299,
+    322
    ],
-   "arcs_today": 10
+   "arcs_today": 4
   },
   {
    "norad": "40118",
@@ -440,11 +455,11 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    280,
-    298,
-    301,
-    323,
-    325
+    282,
+    300,
+    303,
+    324,
+    326
    ],
    "arcs_today": 11
   },
@@ -454,10 +469,10 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    281,
     283,
-    302,
-    326
+    285,
+    304,
+    327
    ],
    "arcs_today": 10
   },
@@ -467,12 +482,12 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    284,
     286,
-    305,
-    306,
-    330,
-    332
+    288,
+    307,
+    308,
+    331,
+    333
    ],
    "arcs_today": 10
   },
@@ -482,11 +497,11 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    287,
-    309,
-    310,
-    334,
-    335
+    289,
+    311,
+    312,
+    335,
+    336
    ],
    "arcs_today": 9
   },
@@ -496,11 +511,11 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    290,
-    291,
-    313,
-    338,
-    339
+    292,
+    293,
+    315,
+    339,
+    340
    ],
    "arcs_today": 8
   },
@@ -510,13 +525,25 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    294,
-    314,
-    317,
-    341,
-    343
+    296,
+    316,
+    319,
+    342,
+    344
    ],
    "arcs_today": 11
+  },
+  {
+   "norad": "40118",
+   "satellite": "GAOFEN-2",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [
+    297,
+    320,
+    345
+   ],
+   "arcs_today": 5
   },
   {
    "norad": "40697",
@@ -525,13 +552,10 @@
    "required": true,
    "candidate_arcs": [
     474,
-    477,
-    498,
-    500,
-    524,
-    526
+    497,
+    523
    ],
-   "arcs_today": 12
+   "arcs_today": 6
   },
   {
    "norad": "40697",
@@ -539,11 +563,11 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    479,
-    480,
-    505,
-    529,
-    531
+    476,
+    477,
+    502,
+    526,
+    528
    ],
    "arcs_today": 11
   },
@@ -553,12 +577,12 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    481,
-    482,
-    507,
-    509,
-    532,
-    535
+    478,
+    479,
+    504,
+    506,
+    529,
+    532
    ],
    "arcs_today": 11
   },
@@ -568,11 +592,11 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    484,
-    510,
-    512,
-    536,
-    538
+    481,
+    507,
+    509,
+    533,
+    535
    ],
    "arcs_today": 12
   },
@@ -582,12 +606,12 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    489,
-    491,
-    514,
-    541,
-    542,
-    543
+    486,
+    488,
+    511,
+    538,
+    539,
+    540
    ],
    "arcs_today": 12
   },
@@ -597,12 +621,12 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    492,
-    493,
-    519,
-    521,
-    545,
-    548
+    489,
+    490,
+    516,
+    518,
+    542,
+    545
    ],
    "arcs_today": 11
   },
@@ -612,23 +636,24 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    494,
-    522,
-    523,
-    549,
-    551
+    491,
+    519,
+    520,
+    546,
+    548
    ],
    "arcs_today": 10
   },
   {
-   "norad": "40894",
-   "satellite": "GAOFEN-9 01",
-   "date_utc": "2026-12-13",
+   "norad": "40697",
+   "satellite": "SENTINEL-2A",
+   "date_utc": "2026-12-21",
    "required": true,
    "candidate_arcs": [
-    425
+    521,
+    551
    ],
-   "arcs_today": 3
+   "arcs_today": 6
   },
   {
    "norad": "40894",
@@ -636,15 +661,14 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    406,
-    407,
-    428,
-    429,
-    449,
-    451,
-    452
+    404,
+    405,
+    426,
+    427,
+    448,
+    449
    ],
-   "arcs_today": 11
+   "arcs_today": 8
   },
   {
    "norad": "40894",
@@ -652,11 +676,11 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    409,
-    410,
-    432,
-    455,
-    456
+    407,
+    408,
+    430,
+    452,
+    453
    ],
    "arcs_today": 10
   },
@@ -666,9 +690,9 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    412,
-    433,
-    458
+    410,
+    431,
+    455
    ],
    "arcs_today": 7
   },
@@ -678,11 +702,11 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    413,
-    435,
-    436,
-    460,
-    461
+    411,
+    433,
+    434,
+    457,
+    458
    ],
    "arcs_today": 10
   },
@@ -692,12 +716,12 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    416,
-    417,
-    438,
-    439,
-    464,
-    465
+    414,
+    415,
+    436,
+    437,
+    461,
+    462
    ],
    "arcs_today": 10
   },
@@ -707,11 +731,11 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    421,
-    443,
-    444,
-    467,
-    469
+    419,
+    441,
+    442,
+    464,
+    466
    ],
    "arcs_today": 11
   },
@@ -721,11 +745,22 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    424,
-    447,
-    473
+    422,
+    423,
+    445,
+    446,
+    470,
+    471
    ],
-   "arcs_today": 8
+   "arcs_today": 11
+  },
+  {
+   "norad": "40894",
+   "satellite": "GAOFEN-9 01",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [],
+   "arcs_today": 2
   },
   {
    "norad": "41335",
@@ -733,41 +768,38 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
+    631,
+    656,
+    684
+   ],
+   "arcs_today": 5
+  },
+  {
+   "norad": "41335",
+   "satellite": "SENTINEL-3A",
+   "date_utc": "2026-12-15",
+   "required": true,
+   "candidate_arcs": [
+    632,
     633,
-    634,
-    657,
-    659,
+    658,
+    660,
     685,
-    687
+    688
    ],
    "arcs_today": 11
   },
   {
    "norad": "41335",
    "satellite": "SENTINEL-3A",
-   "date_utc": "2026-12-15",
+   "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
     635,
-    636,
     661,
     663,
-    688,
+    689,
     691
-   ],
-   "arcs_today": 11
-  },
-  {
-   "norad": "41335",
-   "satellite": "SENTINEL-3A",
-   "date_utc": "2026-12-16",
-   "required": true,
-   "candidate_arcs": [
-    638,
-    664,
-    666,
-    692,
-    694
    ],
    "arcs_today": 12
   },
@@ -777,11 +809,11 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    645,
-    668,
-    670,
-    697,
-    698
+    642,
+    665,
+    667,
+    694,
+    695
    ],
    "arcs_today": 12
   },
@@ -791,12 +823,12 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    647,
-    648,
-    673,
-    675,
-    701,
-    703
+    644,
+    645,
+    670,
+    672,
+    698,
+    700
    ],
    "arcs_today": 11
   },
@@ -806,12 +838,12 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    649,
-    650,
-    677,
-    679,
-    704,
-    707
+    646,
+    647,
+    674,
+    676,
+    701,
+    704
    ],
    "arcs_today": 11
   },
@@ -821,13 +853,24 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    652,
-    680,
-    682,
-    708,
-    710
+    649,
+    677,
+    679,
+    705,
+    707
    ],
    "arcs_today": 12
+  },
+  {
+   "norad": "41335",
+   "satellite": "SENTINEL-3A",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [
+    681,
+    710
+   ],
+   "arcs_today": 6
   },
   {
    "norad": "42063",
@@ -835,13 +878,11 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    556,
-    577,
-    579,
-    604,
-    605
+    553,
+    576,
+    602
    ],
-   "arcs_today": 12
+   "arcs_today": 6
   },
   {
    "norad": "42063",
@@ -849,12 +890,12 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    558,
-    559,
-    582,
-    584,
-    608,
-    610
+    555,
+    556,
+    579,
+    581,
+    605,
+    607
    ],
    "arcs_today": 11
   },
@@ -864,12 +905,12 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    560,
-    561,
-    585,
-    586,
-    611,
-    614
+    557,
+    558,
+    582,
+    583,
+    608,
+    611
    ],
    "arcs_today": 10
   },
@@ -879,12 +920,12 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
+    560,
     563,
-    566,
-    587,
-    589,
-    616,
-    618
+    584,
+    586,
+    613,
+    615
    ],
    "arcs_today": 12
   },
@@ -894,11 +935,11 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    568,
-    569,
-    594,
-    621,
-    623
+    565,
+    566,
+    591,
+    618,
+    620
    ],
    "arcs_today": 11
   },
@@ -908,12 +949,12 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    570,
-    571,
-    596,
-    598,
-    624,
-    627
+    567,
+    568,
+    593,
+    595,
+    621,
+    624
    ],
    "arcs_today": 11
   },
@@ -923,13 +964,25 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    573,
-    599,
-    601,
-    628,
-    630
+    570,
+    596,
+    598,
+    625,
+    627
    ],
    "arcs_today": 12
+  },
+  {
+   "norad": "42063",
+   "satellite": "SENTINEL-2B",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [
+    575,
+    600,
+    630
+   ],
+   "arcs_today": 6
   },
   {
    "norad": "44703",
@@ -937,11 +990,11 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    346,
+    347,
     365,
-    385
+    384
    ],
-   "arcs_today": 9
+   "arcs_today": 3
   },
   {
    "norad": "44703",
@@ -949,10 +1002,10 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    347,
+    348,
     368,
-    386,
-    387
+    385,
+    386
    ],
    "arcs_today": 8
   },
@@ -962,11 +1015,11 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    350,
+    351,
     369,
     370,
-    388,
-    389
+    387,
+    388
    ],
    "arcs_today": 8
   },
@@ -976,10 +1029,10 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    352,
     353,
+    354,
     372,
-    391
+    390
    ],
    "arcs_today": 9
   },
@@ -989,10 +1042,10 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    356,
+    357,
     375,
     376,
-    398
+    397
    ],
    "arcs_today": 9
   },
@@ -1002,10 +1055,10 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    359,
+    360,
     379,
-    400,
-    401
+    399,
+    400
    ],
    "arcs_today": 9
   },
@@ -1015,12 +1068,24 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    360,
+    361,
     382,
-    402,
-    403
+    401,
+    402
    ],
    "arcs_today": 8
+  },
+  {
+   "norad": "44703",
+   "satellite": "GAOFEN-7",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [
+    364,
+    383,
+    403
+   ],
+   "arcs_today": 3
   },
   {
    "norad": "49260",
@@ -1028,9 +1093,22 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    786,
-    787,
-    810,
+    784,
+    807,
+    831
+   ],
+   "arcs_today": 5
+  },
+  {
+   "norad": "49260",
+   "satellite": "LANDSAT 9",
+   "date_utc": "2026-12-15",
+   "required": true,
+   "candidate_arcs": [
+    785,
+    788,
+    808,
+    809,
     832,
     834
    ],
@@ -1039,30 +1117,15 @@
   {
    "norad": "49260",
    "satellite": "LANDSAT 9",
-   "date_utc": "2026-12-15",
-   "required": true,
-   "candidate_arcs": [
-    788,
-    791,
-    811,
-    812,
-    835,
-    837
-   ],
-   "arcs_today": 11
-  },
-  {
-   "norad": "49260",
-   "satellite": "LANDSAT 9",
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    792,
-    793,
-    815,
-    817,
-    840,
-    842
+    789,
+    790,
+    812,
+    814,
+    837,
+    839
    ],
    "arcs_today": 10
   },
@@ -1072,12 +1135,12 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
+    791,
     794,
-    797,
-    818,
-    820,
-    843,
-    845
+    815,
+    817,
+    840,
+    842
    ],
    "arcs_today": 12
   },
@@ -1087,12 +1150,12 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    798,
-    799,
-    823,
-    824,
-    847,
-    849
+    795,
+    796,
+    820,
+    821,
+    844,
+    846
    ],
    "arcs_today": 9
   },
@@ -1102,10 +1165,10 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    803,
-    825,
-    851,
-    853
+    800,
+    822,
+    848,
+    850
    ],
    "arcs_today": 11
   },
@@ -1115,23 +1178,24 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    804,
-    829,
-    830,
-    854,
-    856
+    801,
+    826,
+    827,
+    851,
+    853
    ],
    "arcs_today": 9
   },
   {
-   "norad": "49316",
-   "satellite": "北航亚太一号",
-   "date_utc": "2026-12-13",
+   "norad": "49260",
+   "satellite": "LANDSAT 9",
+   "date_utc": "2026-12-21",
    "required": true,
    "candidate_arcs": [
-    211
+    805,
+    856
    ],
-   "arcs_today": 5
+   "arcs_today": 6
   },
   {
    "norad": "49316",
@@ -1139,10 +1203,10 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    214,
-    232,
-    234,
-    256
+    218,
+    235,
+    237,
+    258
    ],
    "arcs_today": 10
   },
@@ -1152,9 +1216,9 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    217,
-    237,
-    259
+    221,
+    240,
+    261
    ],
    "arcs_today": 9
   },
@@ -1164,21 +1228,7 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    218,
-    240,
-    261,
-    262
-   ],
-   "arcs_today": 9
-  },
-  {
-   "norad": "49316",
-   "satellite": "北航亚太一号",
-   "date_utc": "2026-12-17",
-   "required": true,
-   "candidate_arcs": [
-    221,
-    242,
+    222,
     243,
     263,
     264
@@ -1188,13 +1238,27 @@
   {
    "norad": "49316",
    "satellite": "北航亚太一号",
+   "date_utc": "2026-12-17",
+   "required": true,
+   "candidate_arcs": [
+    225,
+    245,
+    246,
+    265,
+    266
+   ],
+   "arcs_today": 9
+  },
+  {
+   "norad": "49316",
+   "satellite": "北航亚太一号",
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    224,
-    225,
-    244,
-    266
+    228,
+    229,
+    247,
+    268
    ],
    "arcs_today": 8
   },
@@ -1204,10 +1268,10 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    226,
-    227,
-    247,
-    269
+    230,
+    231,
+    250,
+    271
    ],
    "arcs_today": 9
   },
@@ -1217,20 +1281,12 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    250
+    234,
+    253,
+    254,
+    278
    ],
-   "arcs_today": 5
-  },
-  {
-   "norad": "52151",
-   "satellite": "PUJIANG 2",
-   "date_utc": "2026-12-13",
-   "required": true,
-   "candidate_arcs": [
-    1096,
-    1117
-   ],
-   "arcs_today": 5
+   "arcs_today": 9
   },
   {
    "norad": "52151",
@@ -1238,11 +1294,11 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    1076,
+    1075,
+    1097,
     1098,
-    1099,
-    1119,
-    1120
+    1118,
+    1119
    ],
    "arcs_today": 9
   },
@@ -1252,11 +1308,11 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    1079,
+    1078,
+    1100,
     1101,
-    1102,
-    1122,
-    1123
+    1121,
+    1122
    ],
    "arcs_today": 8
   },
@@ -1266,10 +1322,10 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    1082,
-    1105,
-    1125,
-    1126
+    1081,
+    1104,
+    1124,
+    1125
    ],
    "arcs_today": 9
   },
@@ -1279,11 +1335,11 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
+    1085,
     1086,
-    1087,
-    1108,
-    1128,
-    1129
+    1107,
+    1127,
+    1128
    ],
    "arcs_today": 9
   },
@@ -1293,10 +1349,10 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    1090,
-    1111,
-    1131,
-    1132
+    1089,
+    1110,
+    1130,
+    1131
    ],
    "arcs_today": 9
   },
@@ -1306,10 +1362,10 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    1093,
-    1114,
-    1134,
-    1136
+    1092,
+    1113,
+    1133,
+    1135
    ],
    "arcs_today": 10
   },
@@ -1319,10 +1375,13 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    1115,
-    1138
+    1095,
+    1114,
+    1117,
+    1137,
+    1139
    ],
-   "arcs_today": 6
+   "arcs_today": 11
   },
   {
    "norad": "56731",
@@ -1331,15 +1390,11 @@
    "required": true,
    "candidate_arcs": [
     0,
-    2,
     29,
-    32,
-    33,
-    70,
-    71,
+    30,
     72
    ],
-   "arcs_today": 17
+   "arcs_today": 8
   },
   {
    "norad": "56731",
@@ -1347,10 +1402,10 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    6,
+    4,
+    32,
     35,
-    38,
-    39,
+    36,
     75,
     76,
     77
@@ -1363,9 +1418,9 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    9,
-    41,
-    45,
+    7,
+    38,
+    42,
     80,
     81,
     82
@@ -1378,12 +1433,12 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
+    11,
     13,
-    15,
-    16,
-    46,
-    50,
-    51,
+    14,
+    43,
+    47,
+    48,
     85,
     86,
     87
@@ -1396,10 +1451,10 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    19,
-    20,
-    55,
-    57,
+    17,
+    18,
+    52,
+    54,
     90,
     91,
     92
@@ -1412,11 +1467,11 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    23,
-    24,
+    21,
+    22,
+    58,
+    60,
     61,
-    63,
-    64,
     94,
     95,
     96,
@@ -1431,25 +1486,30 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    27,
+    25,
+    26,
+    64,
     67,
     99,
     100,
-    101
+    101,
+    102
    ],
-   "arcs_today": 9
+   "arcs_today": 14
   },
   {
-   "norad": "56732",
-   "satellite": "澳门科学一号 01B",
-   "date_utc": "2026-12-13",
+   "norad": "56731",
+   "satellite": "澳门科学一号 01A",
+   "date_utc": "2026-12-21",
    "required": true,
    "candidate_arcs": [
+    28,
+    70,
     103,
-    136,
-    178
+    104,
+    105
    ],
-   "arcs_today": 7
+   "arcs_today": 9
   },
   {
    "norad": "56732",
@@ -1457,16 +1517,11 @@
    "date_utc": "2026-12-14",
    "required": true,
    "candidate_arcs": [
-    104,
-    107,
-    139,
-    140,
-    142,
-    179,
-    180,
+    108,
+    141,
     183
    ],
-   "arcs_today": 15
+   "arcs_today": 7
   },
   {
    "norad": "56732",
@@ -1474,11 +1529,11 @@
    "date_utc": "2026-12-15",
    "required": true,
    "candidate_arcs": [
-    109,
-    111,
+    110,
+    112,
+    144,
     145,
-    146,
-    148,
+    147,
     184,
     185,
     187,
@@ -1492,11 +1547,11 @@
    "date_utc": "2026-12-16",
    "required": true,
    "candidate_arcs": [
-    114,
-    116,
-    151,
+    115,
+    117,
+    150,
+    152,
     153,
-    154,
     189,
     190,
     192,
@@ -1510,11 +1565,11 @@
    "date_utc": "2026-12-17",
    "required": true,
    "candidate_arcs": [
-    119,
-    121,
-    157,
+    120,
+    122,
+    156,
+    158,
     159,
-    160,
     194,
     195,
     197,
@@ -1528,10 +1583,10 @@
    "date_utc": "2026-12-18",
    "required": true,
    "candidate_arcs": [
-    124,
-    126,
-    163,
-    165,
+    125,
+    127,
+    162,
+    164,
     199,
     200,
     202,
@@ -1545,10 +1600,10 @@
    "date_utc": "2026-12-19",
    "required": true,
    "candidate_arcs": [
-    129,
-    131,
-    169,
-    172,
+    130,
+    132,
+    168,
+    171,
     204,
     207,
     208,
@@ -1562,10 +1617,27 @@
    "date_utc": "2026-12-20",
    "required": true,
    "candidate_arcs": [
-    134,
-    176
+    135,
+    137,
+    175,
+    177,
+    180,
+    212,
+    213,
+    214
    ],
-   "arcs_today": 5
+   "arcs_today": 16
+  },
+  {
+   "norad": "56732",
+   "satellite": "澳门科学一号 01B",
+   "date_utc": "2026-12-21",
+   "required": true,
+   "candidate_arcs": [
+    138,
+    181
+   ],
+   "arcs_today": 4
   }
  ]
 }
