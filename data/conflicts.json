@@ -1,31 +1,23 @@
 {
- "generated_utc": "2026-12-16T01:08:07Z",
- "arcs_generated_utc": "2026-12-16T01:08:07Z",
+ "generated_utc": "2026-12-16T21:42:20Z",
+ "arcs_generated_utc": "2026-12-16T21:42:20Z",
  "switch_gap_min": 2.0,
  "counts": {
-  "total": 19,
+  "total": 18,
   "by_type": {
-   "overlap": 13,
-   "gap": 6
+   "overlap": 14,
+   "gap": 4
   },
   "by_station": {
    "北航杭州": 9,
-   "北航学院路": 10
+   "北航学院路": 9
   },
   "arcs_total": 276
  },
  "conflicts": [
   {
    "station": "北航杭州",
-   "arc_a": 28,
-   "arc_b": 137,
-   "type": "gap",
-   "detail_min": 0.4,
-   "same_satellite": false
-  },
-  {
-   "station": "北航杭州",
-   "arc_a": 153,
+   "arc_a": 150,
    "arc_b": 242,
    "type": "overlap",
    "detail_min": -0.9,
@@ -33,15 +25,15 @@
   },
   {
    "station": "北航杭州",
-   "arc_a": 159,
+   "arc_a": 156,
    "arc_b": 244,
    "type": "gap",
-   "detail_min": 1.8,
+   "detail_min": 1.9,
    "same_satellite": false
   },
   {
    "station": "北航杭州",
-   "arc_a": 160,
+   "arc_a": 157,
    "arc_b": 245,
    "type": "overlap",
    "detail_min": -5.4,
@@ -50,7 +42,7 @@
   {
    "station": "北航杭州",
    "arc_a": 247,
-   "arc_b": 166,
+   "arc_b": 163,
    "type": "overlap",
    "detail_min": -3.0,
    "same_satellite": false
@@ -58,9 +50,33 @@
   {
    "station": "北航杭州",
    "arc_a": 250,
-   "arc_b": 172,
+   "arc_b": 169,
    "type": "gap",
    "detail_min": 0.2,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 174,
+   "arc_b": 64,
+   "type": "overlap",
+   "detail_min": -0.2,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 175,
+   "arc_b": 65,
+   "type": "overlap",
+   "detail_min": -4.6,
+   "same_satellite": false
+  },
+  {
+   "station": "北航杭州",
+   "arc_a": 176,
+   "arc_b": 66,
+   "type": "overlap",
+   "detail_min": -6.8,
    "same_satellite": false
   },
   {
@@ -68,103 +84,79 @@
    "arc_a": 177,
    "arc_b": 67,
    "type": "overlap",
-   "detail_min": -0.3,
-   "same_satellite": false
-  },
-  {
-   "station": "北航杭州",
-   "arc_a": 178,
-   "arc_b": 68,
-   "type": "overlap",
-   "detail_min": -4.7,
-   "same_satellite": false
-  },
-  {
-   "station": "北航杭州",
-   "arc_a": 179,
-   "arc_b": 69,
-   "type": "overlap",
    "detail_min": -6.8,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 70,
-   "arc_b": 180,
-   "type": "overlap",
-   "detail_min": -2.1,
-   "same_satellite": false
-  },
-  {
-   "station": "北航学院路",
-   "arc_a": 71,
-   "arc_b": 181,
-   "type": "gap",
-   "detail_min": 1.4,
-   "same_satellite": false
-  },
-  {
-   "station": "北航学院路",
-   "arc_a": 193,
-   "arc_b": 262,
+   "arc_a": 192,
+   "arc_b": 261,
    "type": "gap",
    "detail_min": 0.5,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 198,
-   "arc_b": 266,
+   "arc_a": 197,
+   "arc_b": 265,
    "type": "overlap",
    "detail_min": -3.5,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 202,
-   "arc_b": 269,
+   "arc_a": 201,
+   "arc_b": 268,
    "type": "gap",
    "detail_min": 1.7,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 203,
-   "arc_b": 270,
+   "arc_a": 202,
+   "arc_b": 269,
    "type": "overlap",
    "detail_min": -7.3,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 273,
-   "arc_b": 208,
+   "arc_a": 272,
+   "arc_b": 207,
    "type": "overlap",
    "detail_min": -4.7,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 275,
-   "arc_b": 213,
+   "arc_a": 274,
+   "arc_b": 212,
    "type": "overlap",
-   "detail_min": -1.2,
+   "detail_min": -1.3,
+   "same_satellite": false
+  },
+  {
+   "station": "北航学院路",
+   "arc_a": 212,
+   "arc_b": 99,
+   "type": "overlap",
+   "detail_min": -3.2,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
    "arc_a": 213,
-   "arc_b": 102,
+   "arc_b": 100,
    "type": "overlap",
-   "detail_min": -3.3,
+   "detail_min": -6.0,
    "same_satellite": false
   },
   {
    "station": "北航学院路",
-   "arc_a": 214,
-   "arc_b": 103,
+   "arc_a": 101,
+   "arc_b": 214,
    "type": "overlap",
-   "detail_min": -6.1,
+   "detail_min": -5.6,
    "same_satellite": false
   }
  ]
