@@ -1,30 +1,18 @@
 {
- "generated_utc": "2026-12-20T21:33:53Z",
+ "generated_utc": "2026-12-21T01:14:28Z",
  "high_elev_deg": 30.0,
  "note": "内部文件，排班器用；前端只读 conflicts.json",
  "tasks": [
   {
    "norad": "49316",
    "satellite": "北航亚太一号",
-   "date_utc": "2026-12-20",
+   "date_utc": "2026-12-21",
    "required": true,
    "candidate_arcs": [
     221,
     240,
     259
    ],
-   "arcs_today": 3
-  },
-  {
-   "norad": "49316",
-   "satellite": "北航亚太一号",
-   "date_utc": "2026-12-21",
-   "required": true,
-   "candidate_arcs": [
-    224,
-    243,
-    262
-   ],
    "arcs_today": 9
   },
   {
@@ -33,10 +21,10 @@
    "date_utc": "2026-12-22",
    "required": true,
    "candidate_arcs": [
-    225,
-    246,
-    263,
-    264
+    222,
+    243,
+    260,
+    261
    ],
    "arcs_today": 8
   },
@@ -46,11 +34,11 @@
    "date_utc": "2026-12-23",
    "required": true,
    "candidate_arcs": [
-    228,
-    247,
-    248,
-    265,
-    266
+    225,
+    244,
+    245,
+    262,
+    263
    ],
    "arcs_today": 8
   },
@@ -60,10 +48,10 @@
    "date_utc": "2026-12-24",
    "required": true,
    "candidate_arcs": [
-    231,
-    232,
-    249,
-    268
+    228,
+    229,
+    246,
+    265
    ],
    "arcs_today": 8
   },
@@ -73,11 +61,11 @@
    "date_utc": "2026-12-25",
    "required": true,
    "candidate_arcs": [
-    233,
-    234,
-    252,
-    271,
-    274
+    230,
+    231,
+    249,
+    268,
+    271
    ],
    "arcs_today": 9
   },
@@ -87,50 +75,40 @@
    "date_utc": "2026-12-26",
    "required": true,
    "candidate_arcs": [
+    234,
+    252,
+    253,
+    275
+   ],
+   "arcs_today": 9
+  },
+  {
+   "norad": "49316",
+   "satellite": "北航亚太一号",
+   "date_utc": "2026-12-27",
+   "required": true,
+   "candidate_arcs": [
     237,
-    255,
     256,
+    277,
     278
    ],
    "arcs_today": 9
   },
   {
-   "norad": "49316",
-   "satellite": "北航亚太一号",
-   "date_utc": "2026-12-27",
-   "required": true,
-   "candidate_arcs": [
-    280
-   ],
-   "arcs_today": 6
-  },
-  {
-   "norad": "56731",
-   "satellite": "澳门科学一号 01A",
-   "date_utc": "2026-12-20",
-   "required": true,
-   "candidate_arcs": [
-    0,
-    31,
-    73
-   ],
-   "arcs_today": 5
-  },
-  {
    "norad": "56731",
    "satellite": "澳门科学一号 01A",
    "date_utc": "2026-12-21",
    "required": true,
    "candidate_arcs": [
+    0,
     2,
-    4,
-    34,
-    37,
-    74,
-    75,
-    76
+    29,
+    32,
+    70,
+    71
    ],
-   "arcs_today": 15
+   "arcs_today": 13
   },
   {
    "norad": "56731",
@@ -138,32 +116,32 @@
    "date_utc": "2026-12-22",
    "required": true,
    "candidate_arcs": [
-    6,
-    9,
-    40,
+    4,
+    7,
+    35,
+    36,
+    38,
+    74,
+    75,
+    76,
+    79
+   ],
+   "arcs_today": 17
+  },
+  {
+   "norad": "56731",
+   "satellite": "澳门科学一号 01A",
+   "date_utc": "2026-12-23",
+   "required": true,
+   "candidate_arcs": [
+    11,
     41,
-    43,
-    79,
+    42,
+    44,
     80,
     81,
     84
    ],
-   "arcs_today": 17
-  },
-  {
-   "norad": "56731",
-   "satellite": "澳门科学一号 01A",
-   "date_utc": "2026-12-23",
-   "required": true,
-   "candidate_arcs": [
-    13,
-    46,
-    47,
-    49,
-    85,
-    86,
-    89
-   ],
    "arcs_today": 15
   },
   {
@@ -172,14 +150,14 @@
    "date_utc": "2026-12-24",
    "required": true,
    "candidate_arcs": [
+    13,
     15,
-    17,
-    53,
-    54,
-    90,
-    91,
-    94,
-    95
+    48,
+    49,
+    85,
+    86,
+    89,
+    90
    ],
    "arcs_today": 16
   },
@@ -189,13 +167,13 @@
    "date_utc": "2026-12-25",
    "required": true,
    "candidate_arcs": [
-    19,
-    20,
-    58,
-    59,
-    96,
-    99,
-    100
+    17,
+    18,
+    53,
+    54,
+    91,
+    94,
+    95
    ],
    "arcs_today": 14
   },
@@ -205,14 +183,14 @@
    "date_utc": "2026-12-26",
    "required": true,
    "candidate_arcs": [
-    23,
-    24,
-    63,
-    65,
-    66,
-    101,
-    103,
-    104
+    21,
+    22,
+    58,
+    60,
+    61,
+    96,
+    98,
+    99
    ],
    "arcs_today": 14
   },
@@ -222,28 +200,26 @@
    "date_utc": "2026-12-27",
    "required": true,
    "candidate_arcs": [
-    27,
-    28,
-    69,
-    71,
-    72,
-    105,
-    106,
-    107
+    25,
+    26,
+    64,
+    66,
+    67,
+    100,
+    101,
+    102,
+    103,
+    104
    ],
-   "arcs_today": 12
+   "arcs_today": 16
   },
   {
-   "norad": "56732",
-   "satellite": "澳门科学一号 01B",
-   "date_utc": "2026-12-20",
+   "norad": "56731",
+   "satellite": "澳门科学一号 01A",
+   "date_utc": "2026-12-28",
    "required": true,
-   "candidate_arcs": [
-    141,
-    184,
-    185
-   ],
-   "arcs_today": 4
+   "candidate_arcs": [],
+   "arcs_today": 1
   },
   {
    "norad": "56732",
@@ -251,14 +227,14 @@
    "date_utc": "2026-12-21",
    "required": true,
    "candidate_arcs": [
-    108,
-    111,
+    106,
+    109,
+    140,
     142,
-    144,
-    147,
-    188,
-    189,
-    190
+    145,
+    185,
+    186,
+    187
    ],
    "arcs_today": 15
   },
@@ -268,15 +244,15 @@
    "date_utc": "2026-12-22",
    "required": true,
    "candidate_arcs": [
+    110,
     112,
-    114,
+    146,
     148,
-    150,
-    153,
-    192,
-    193,
-    194,
-    195
+    151,
+    189,
+    190,
+    191,
+    192
    ],
    "arcs_today": 16
   },
@@ -286,15 +262,15 @@
    "date_utc": "2026-12-23",
    "required": true,
    "candidate_arcs": [
+    115,
     117,
-    119,
-    155,
-    156,
-    159,
-    197,
-    198,
-    199,
-    200
+    153,
+    154,
+    157,
+    194,
+    195,
+    196,
+    197
    ],
    "arcs_today": 16
   },
@@ -304,15 +280,15 @@
    "date_utc": "2026-12-24",
    "required": true,
    "candidate_arcs": [
+    120,
     122,
-    124,
-    161,
-    162,
-    165,
-    203,
-    204,
-    205,
-    206
+    159,
+    160,
+    163,
+    200,
+    201,
+    202,
+    203
    ],
    "arcs_today": 17
   },
@@ -322,14 +298,14 @@
    "date_utc": "2026-12-25",
    "required": true,
    "candidate_arcs": [
-    127,
-    128,
-    167,
-    168,
-    171,
-    208,
-    209,
-    210
+    125,
+    126,
+    165,
+    166,
+    169,
+    205,
+    206,
+    207
    ],
    "arcs_today": 15
   },
@@ -339,13 +315,13 @@
    "date_utc": "2026-12-26",
    "required": true,
    "candidate_arcs": [
+    129,
     131,
-    133,
-    174,
-    178,
-    213,
-    214,
-    215
+    172,
+    176,
+    210,
+    211,
+    212
    ],
    "arcs_today": 17
   },
@@ -355,15 +331,26 @@
    "date_utc": "2026-12-27",
    "required": true,
    "candidate_arcs": [
+    134,
     136,
-    138,
-    180,
-    183,
-    218,
-    219,
-    220
+    178,
+    181,
+    182,
+    215,
+    216,
+    217
    ],
-   "arcs_today": 13
+   "arcs_today": 16
+  },
+  {
+   "norad": "56732",
+   "satellite": "澳门科学一号 01B",
+   "date_utc": "2026-12-28",
+   "required": true,
+   "candidate_arcs": [
+    139
+   ],
+   "arcs_today": 1
   }
  ]
 }
