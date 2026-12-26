@@ -1,62 +1,22 @@
 {
- "generated_utc": "2026-12-25T22:50:46Z",
- "arcs_generated_utc": "2026-12-25T22:50:46Z",
- "conflicts_generated_utc": "2026-12-25T22:50:46Z",
+ "generated_utc": "2026-12-26T02:57:55Z",
+ "arcs_generated_utc": "2026-12-26T02:57:55Z",
+ "conflicts_generated_utc": "2026-12-26T02:57:55Z",
  "switch_gap_min": 2.0,
  "score_rule": "demand_rare",
  "assignments": [
   {
-   "arc_id": 143,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-25T22:45:51Z",
-   "end_utc": "2026-12-25T22:53:54Z",
-   "duration_min": 8.0,
-   "peak_elev_deg": 89.7
-  },
-  {
-   "arc_id": 74,
-   "station": "北航学院路",
+   "arc_id": 31,
+   "station": "澳科大",
    "satellite": "澳门科学一号 01A",
    "norad": "56731",
-   "start_utc": "2026-12-25T23:01:53Z",
-   "end_utc": "2026-12-25T23:09:01Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 76.0
+   "start_utc": "2027-01-02T00:56:45Z",
+   "end_utc": "2027-01-02T01:03:39Z",
+   "duration_min": 6.9,
+   "peak_elev_deg": 50.6
   },
   {
-   "arc_id": 259,
-   "station": "北航杭州",
-   "satellite": "北航亚太一号",
-   "norad": "49316",
-   "start_utc": "2027-01-01T09:53:55Z",
-   "end_utc": "2027-01-01T10:01:00Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 42.4
-  },
-  {
-   "arc_id": 223,
-   "station": "澳科大",
-   "satellite": "北航亚太一号",
-   "norad": "49316",
-   "start_utc": "2026-12-25T22:17:07Z",
-   "end_utc": "2026-12-25T22:24:32Z",
-   "duration_min": 7.4,
-   "peak_elev_deg": 70.7
-  },
-  {
-   "arc_id": 260,
-   "station": "北航学院路",
-   "satellite": "北航亚太一号",
-   "norad": "49316",
-   "start_utc": "2026-12-25T22:22:02Z",
-   "end_utc": "2026-12-25T22:28:39Z",
-   "duration_min": 6.6,
-   "peak_elev_deg": 30.2
-  },
-  {
-   "arc_id": 267,
+   "arc_id": 262,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -66,37 +26,37 @@
    "peak_elev_deg": 82.2
   },
   {
-   "arc_id": 236,
+   "arc_id": 231,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-30T10:28:00Z",
+   "start_utc": "2026-12-30T10:27:59Z",
    "end_utc": "2026-12-30T10:35:22Z",
    "duration_min": 7.4,
    "peak_elev_deg": 69.4
   },
   {
-   "arc_id": 247,
+   "arc_id": 242,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-27T21:47:10Z",
+   "start_utc": "2026-12-27T21:47:09Z",
    "end_utc": "2026-12-27T21:54:32Z",
    "duration_min": 7.4,
    "peak_elev_deg": 69.3
   },
   {
-   "arc_id": 250,
+   "arc_id": 245,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-28T21:31:17Z",
-   "end_utc": "2026-12-28T21:38:38Z",
+   "end_utc": "2026-12-28T21:38:37Z",
    "duration_min": 7.3,
    "peak_elev_deg": 66.8
   },
   {
-   "arc_id": 226,
+   "arc_id": 221,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -106,7 +66,7 @@
    "peak_elev_deg": 62.9
   },
   {
-   "arc_id": 253,
+   "arc_id": 248,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -116,37 +76,57 @@
    "peak_elev_deg": 60.8
   },
   {
-   "arc_id": 269,
+   "arc_id": 264,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-28T21:33:55Z",
-   "end_utc": "2026-12-28T21:41:13Z",
+   "end_utc": "2026-12-28T21:41:12Z",
    "duration_min": 7.3,
    "peak_elev_deg": 60.0
   },
   {
-   "arc_id": 273,
-   "station": "北航学院路",
+   "arc_id": 237,
+   "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-30T10:23:21Z",
-   "end_utc": "2026-12-30T10:30:39Z",
+   "start_utc": "2027-01-01T21:59:45Z",
+   "end_utc": "2027-01-01T22:07:00Z",
    "duration_min": 7.3,
-   "peak_elev_deg": 58.7
+   "peak_elev_deg": 59.0
   },
   {
    "arc_id": 268,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-28T10:55:14Z",
+   "start_utc": "2026-12-30T10:23:20Z",
+   "end_utc": "2026-12-30T10:30:39Z",
+   "duration_min": 7.3,
+   "peak_elev_deg": 58.7
+  },
+  {
+   "arc_id": 278,
+   "station": "北航学院路",
+   "satellite": "北航亚太一号",
+   "norad": "49316",
+   "start_utc": "2027-01-01T22:04:12Z",
+   "end_utc": "2027-01-01T22:11:24Z",
+   "duration_min": 7.2,
+   "peak_elev_deg": 51.2
+  },
+  {
+   "arc_id": 263,
+   "station": "北航学院路",
+   "satellite": "北航亚太一号",
+   "norad": "49316",
+   "start_utc": "2026-12-28T10:55:13Z",
    "end_utc": "2026-12-28T11:02:23Z",
    "duration_min": 7.2,
    "peak_elev_deg": 50.0
   },
   {
-   "arc_id": 264,
+   "arc_id": 259,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -156,27 +136,47 @@
    "peak_elev_deg": 48.9
   },
   {
-   "arc_id": 243,
+   "arc_id": 238,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-26T09:55:29Z",
+   "start_utc": "2026-12-26T09:55:28Z",
    "end_utc": "2026-12-26T10:02:33Z",
    "duration_min": 7.1,
    "peak_elev_deg": 44.5
   },
   {
-   "arc_id": 237,
+   "arc_id": 254,
+   "station": "北航杭州",
+   "satellite": "北航亚太一号",
+   "norad": "49316",
+   "start_utc": "2027-01-01T09:53:55Z",
+   "end_utc": "2027-01-01T10:00:59Z",
+   "duration_min": 7.1,
+   "peak_elev_deg": 42.4
+  },
+  {
+   "arc_id": 255,
+   "station": "北航杭州",
+   "satellite": "北航亚太一号",
+   "norad": "49316",
+   "start_utc": "2027-01-01T22:01:42Z",
+   "end_utc": "2027-01-01T22:08:41Z",
+   "duration_min": 7.0,
+   "peak_elev_deg": 40.7
+  },
+  {
+   "arc_id": 232,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-30T22:31:42Z",
-   "end_utc": "2026-12-30T22:38:42Z",
+   "end_utc": "2026-12-30T22:38:41Z",
    "duration_min": 7.0,
    "peak_elev_deg": 40.0
   },
   {
-   "arc_id": 244,
+   "arc_id": 239,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -186,17 +186,17 @@
    "peak_elev_deg": 38.9
   },
   {
-   "arc_id": 230,
+   "arc_id": 225,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-28T11:00:03Z",
-   "end_utc": "2026-12-28T11:06:50Z",
+   "end_utc": "2026-12-28T11:06:49Z",
    "duration_min": 6.8,
    "peak_elev_deg": 34.8
   },
   {
-   "arc_id": 229,
+   "arc_id": 224,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -206,97 +206,97 @@
    "peak_elev_deg": 34.4
   },
   {
-   "arc_id": 266,
+   "arc_id": 261,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-27T11:11:22Z",
-   "end_utc": "2026-12-27T11:17:57Z",
+   "end_utc": "2026-12-27T11:17:56Z",
    "duration_min": 6.6,
    "peak_elev_deg": 31.1
   },
   {
-   "arc_id": 270,
+   "arc_id": 265,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-29T10:39:13Z",
    "end_utc": "2026-12-29T10:46:37Z",
    "duration_min": 7.4,
-   "peak_elev_deg": 83.5
+   "peak_elev_deg": 83.6
   },
   {
-   "arc_id": 256,
+   "arc_id": 251,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-31T10:09:41Z",
-   "end_utc": "2026-12-31T10:17:06Z",
+   "end_utc": "2026-12-31T10:17:05Z",
    "duration_min": 7.4,
    "peak_elev_deg": 76.1
   },
   {
-   "arc_id": 239,
+   "arc_id": 234,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-31T22:15:36Z",
+   "start_utc": "2026-12-31T22:15:35Z",
    "end_utc": "2026-12-31T22:22:58Z",
    "duration_min": 7.4,
-   "peak_elev_deg": 74.8
+   "peak_elev_deg": 74.9
+  },
+  {
+   "arc_id": 228,
+   "station": "澳科大",
+   "satellite": "北航亚太一号",
+   "norad": "49316",
+   "start_utc": "2026-12-29T10:43:54Z",
+   "end_utc": "2026-12-29T10:51:14Z",
+   "duration_min": 7.3,
+   "peak_elev_deg": 63.9
+  },
+  {
+   "arc_id": 247,
+   "station": "北航杭州",
+   "satellite": "北航亚太一号",
+   "norad": "49316",
+   "start_utc": "2026-12-29T21:15:38Z",
+   "end_utc": "2026-12-29T21:22:31Z",
+   "duration_min": 6.9,
+   "peak_elev_deg": 37.8
   },
   {
    "arc_id": 233,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-29T10:43:55Z",
-   "end_utc": "2026-12-29T10:51:14Z",
-   "duration_min": 7.3,
-   "peak_elev_deg": 63.9
-  },
-  {
-   "arc_id": 252,
-   "station": "北航杭州",
-   "satellite": "北航亚太一号",
-   "norad": "49316",
-   "start_utc": "2026-12-29T21:15:39Z",
-   "end_utc": "2026-12-29T21:22:32Z",
-   "duration_min": 6.9,
-   "peak_elev_deg": 37.8
-  },
-  {
-   "arc_id": 238,
-   "station": "澳科大",
-   "satellite": "北航亚太一号",
-   "norad": "49316",
    "start_utc": "2026-12-31T10:12:18Z",
-   "end_utc": "2026-12-31T10:19:14Z",
+   "end_utc": "2026-12-31T10:19:13Z",
    "duration_min": 6.9,
    "peak_elev_deg": 37.4
+  },
+  {
+   "arc_id": 266,
+   "station": "北航学院路",
+   "satellite": "北航亚太一号",
+   "norad": "49316",
+   "start_utc": "2026-12-29T21:18:16Z",
+   "end_utc": "2026-12-29T21:25:07Z",
+   "duration_min": 6.8,
+   "peak_elev_deg": 36.5
   },
   {
    "arc_id": 271,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-29T21:18:17Z",
-   "end_utc": "2026-12-29T21:25:07Z",
-   "duration_min": 6.8,
-   "peak_elev_deg": 36.5
-  },
-  {
-   "arc_id": 276,
-   "station": "北航学院路",
-   "satellite": "北航亚太一号",
-   "norad": "49316",
    "start_utc": "2026-12-31T10:07:36Z",
    "end_utc": "2026-12-31T10:14:28Z",
    "duration_min": 6.9,
-   "peak_elev_deg": 35.5
+   "peak_elev_deg": 35.4
   },
   {
-   "arc_id": 251,
+   "arc_id": 246,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -306,74 +306,74 @@
    "peak_elev_deg": 34.7
   },
   {
-   "arc_id": 279,
+   "arc_id": 274,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-31T22:20:28Z",
-   "end_utc": "2026-12-31T22:27:07Z",
+   "start_utc": "2026-12-31T22:20:27Z",
+   "end_utc": "2026-12-31T22:27:06Z",
    "duration_min": 6.6,
    "peak_elev_deg": 31.3
   },
   {
-   "arc_id": 108,
+   "arc_id": 187,
    "station": "北航学院路",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2027-01-01T21:38:31Z",
-   "end_utc": "2027-01-01T21:45:39Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 81.4
+   "satellite": "澳门科学一号 01B",
+   "norad": "56732",
+   "start_utc": "2026-12-26T20:51:22Z",
+   "end_utc": "2026-12-26T20:59:25Z",
+   "duration_min": 8.1,
+   "peak_elev_deg": 78.4
   },
   {
-   "arc_id": 107,
+   "arc_id": 186,
    "station": "北航学院路",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2027-01-01T20:00:12Z",
-   "end_utc": "2027-01-01T20:07:19Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 74.3
+   "satellite": "澳门科学一号 01B",
+   "norad": "56732",
+   "start_utc": "2026-12-26T19:11:07Z",
+   "end_utc": "2026-12-26T19:19:12Z",
+   "duration_min": 8.1,
+   "peak_elev_deg": 75.6
   },
   {
-   "arc_id": 70,
+   "arc_id": 143,
    "station": "北航杭州",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2027-01-01T16:43:29Z",
-   "end_utc": "2027-01-01T16:50:31Z",
-   "duration_min": 7.0,
-   "peak_elev_deg": 67.0
+   "satellite": "澳门科学一号 01B",
+   "norad": "56732",
+   "start_utc": "2026-12-26T15:50:29Z",
+   "end_utc": "2026-12-26T15:58:34Z",
+   "duration_min": 8.1,
+   "peak_elev_deg": 72.7
   },
   {
-   "arc_id": 28,
+   "arc_id": 147,
+   "station": "北航杭州",
+   "satellite": "澳门科学一号 01B",
+   "norad": "56732",
+   "start_utc": "2026-12-26T22:33:20Z",
+   "end_utc": "2026-12-26T22:41:19Z",
+   "duration_min": 8.0,
+   "peak_elev_deg": 70.6
+  },
+  {
+   "arc_id": 111,
    "station": "澳科大",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2027-01-01T16:40:57Z",
-   "end_utc": "2027-01-01T16:47:57Z",
-   "duration_min": 7.0,
-   "peak_elev_deg": 62.6
+   "satellite": "澳门科学一号 01B",
+   "norad": "56732",
+   "start_utc": "2026-12-26T15:47:54Z",
+   "end_utc": "2026-12-26T15:55:57Z",
+   "duration_min": 8.0,
+   "peak_elev_deg": 63.7
   },
   {
-   "arc_id": 106,
+   "arc_id": 185,
    "station": "北航学院路",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2027-01-01T18:22:04Z",
-   "end_utc": "2027-01-01T18:29:01Z",
-   "duration_min": 6.9,
-   "peak_elev_deg": 53.7
-  },
-  {
-   "arc_id": 26,
-   "station": "澳科大",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2027-01-01T01:36:53Z",
-   "end_utc": "2027-01-01T01:43:29Z",
-   "duration_min": 6.6,
-   "peak_elev_deg": 36.1
+   "satellite": "澳门科学一号 01B",
+   "norad": "56732",
+   "start_utc": "2026-12-26T17:31:00Z",
+   "end_utc": "2026-12-26T17:38:59Z",
+   "duration_min": 8.0,
+   "peak_elev_deg": 60.3
   },
   {
    "arc_id": 86,
@@ -396,14 +396,44 @@
    "peak_elev_deg": 87.5
   },
   {
-   "arc_id": 191,
+   "arc_id": 32,
+   "station": "北航杭州",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2026-12-26T02:20:13Z",
+   "end_utc": "2026-12-26T02:27:21Z",
+   "duration_min": 7.1,
+   "peak_elev_deg": 83.6
+  },
+  {
+   "arc_id": 74,
+   "station": "北航杭州",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T23:18:31Z",
+   "end_utc": "2027-01-01T23:25:38Z",
+   "duration_min": 7.1,
+   "peak_elev_deg": 82.3
+  },
+  {
+   "arc_id": 108,
    "station": "北航学院路",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T20:51:22Z",
-   "end_utc": "2026-12-26T20:59:25Z",
-   "duration_min": 8.1,
-   "peak_elev_deg": 78.4
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T21:38:31Z",
+   "end_utc": "2027-01-01T21:45:39Z",
+   "duration_min": 7.1,
+   "peak_elev_deg": 81.4
+  },
+  {
+   "arc_id": 78,
+   "station": "北航学院路",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2026-12-26T22:21:54Z",
+   "end_utc": "2026-12-26T22:29:03Z",
+   "duration_min": 7.1,
+   "peak_elev_deg": 79.7
   },
   {
    "arc_id": 87,
@@ -416,14 +446,24 @@
    "peak_elev_deg": 76.8
   },
   {
-   "arc_id": 190,
+   "arc_id": 2,
+   "station": "澳科大",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2026-12-26T19:02:39Z",
+   "end_utc": "2026-12-26T19:09:43Z",
+   "duration_min": 7.1,
+   "peak_elev_deg": 75.0
+  },
+  {
+   "arc_id": 107,
    "station": "北航学院路",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T19:11:07Z",
-   "end_utc": "2026-12-26T19:19:12Z",
-   "duration_min": 8.1,
-   "peak_elev_deg": 75.6
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T20:00:12Z",
+   "end_utc": "2027-01-01T20:07:19Z",
+   "duration_min": 7.1,
+   "peak_elev_deg": 74.3
   },
   {
    "arc_id": 97,
@@ -446,16 +486,6 @@
    "peak_elev_deg": 72.9
   },
   {
-   "arc_id": 146,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T15:50:29Z",
-   "end_utc": "2026-12-26T15:58:34Z",
-   "duration_min": 8.1,
-   "peak_elev_deg": 72.7
-  },
-  {
    "arc_id": 59,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01A",
@@ -476,14 +506,14 @@
    "peak_elev_deg": 71.8
   },
   {
-   "arc_id": 150,
+   "arc_id": 70,
    "station": "北航杭州",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T22:33:20Z",
-   "end_utc": "2026-12-26T22:41:19Z",
-   "duration_min": 8.0,
-   "peak_elev_deg": 70.6
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T16:43:29Z",
+   "end_utc": "2027-01-01T16:50:31Z",
+   "duration_min": 7.0,
+   "peak_elev_deg": 67.0
   },
   {
    "arc_id": 9,
@@ -496,14 +526,14 @@
    "peak_elev_deg": 65.3
   },
   {
-   "arc_id": 112,
+   "arc_id": 1,
    "station": "澳科大",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T15:47:54Z",
-   "end_utc": "2026-12-26T15:55:57Z",
-   "duration_min": 8.0,
-   "peak_elev_deg": 63.7
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2026-12-26T03:58:24Z",
+   "end_utc": "2026-12-26T04:05:27Z",
+   "duration_min": 7.0,
+   "peak_elev_deg": 64.4
   },
   {
    "arc_id": 98,
@@ -514,6 +544,16 @@
    "end_utc": "2026-12-30T23:05:38Z",
    "duration_min": 7.1,
    "peak_elev_deg": 63.5
+  },
+  {
+   "arc_id": 28,
+   "station": "澳科大",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T16:40:57Z",
+   "end_utc": "2027-01-01T16:47:57Z",
+   "duration_min": 7.0,
+   "peak_elev_deg": 62.6
   },
   {
    "arc_id": 101,
@@ -536,24 +576,14 @@
    "peak_elev_deg": 62.5
   },
   {
-   "arc_id": 189,
+   "arc_id": 106,
    "station": "北航学院路",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T17:31:00Z",
-   "end_utc": "2026-12-26T17:38:59Z",
-   "duration_min": 8.0,
-   "peak_elev_deg": 60.3
-  },
-  {
-   "arc_id": 110,
-   "station": "澳科大",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T00:25:58Z",
-   "end_utc": "2026-12-26T00:33:52Z",
-   "duration_min": 7.9,
-   "peak_elev_deg": 58.3
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T18:22:04Z",
+   "end_utc": "2027-01-01T18:29:01Z",
+   "duration_min": 6.9,
+   "peak_elev_deg": 53.7
   },
   {
    "arc_id": 44,
@@ -596,6 +626,16 @@
    "peak_elev_deg": 45.0
   },
   {
+   "arc_id": 34,
+   "station": "北航杭州",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2026-12-26T19:05:24Z",
+   "end_utc": "2026-12-26T19:12:08Z",
+   "duration_min": 6.7,
+   "peak_elev_deg": 41.4
+  },
+  {
    "arc_id": 84,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01A",
@@ -614,6 +654,16 @@
    "end_utc": "2026-12-28T17:49:36Z",
    "duration_min": 6.6,
    "peak_elev_deg": 37.3
+  },
+  {
+   "arc_id": 26,
+   "station": "澳科大",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T01:36:53Z",
+   "end_utc": "2027-01-01T01:43:29Z",
+   "duration_min": 6.6,
+   "peak_elev_deg": 36.1
   },
   {
    "arc_id": 17,
@@ -646,7 +696,17 @@
    "peak_elev_deg": 34.1
   },
   {
-   "arc_id": 152,
+   "arc_id": 35,
+   "station": "北航杭州",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2026-12-26T20:43:51Z",
+   "end_utc": "2026-12-26T20:50:17Z",
+   "duration_min": 6.4,
+   "peak_elev_deg": 31.0
+  },
+  {
+   "arc_id": 149,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -656,17 +716,7 @@
    "peak_elev_deg": 88.3
   },
   {
-   "arc_id": 75,
-   "station": "北航学院路",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T00:40:13Z",
-   "end_utc": "2026-12-26T00:47:22Z",
-   "duration_min": 7.2,
-   "peak_elev_deg": 86.8
-  },
-  {
-   "arc_id": 204,
+   "arc_id": 200,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -674,16 +724,6 @@
    "end_utc": "2026-12-29T17:01:22Z",
    "duration_min": 8.1,
    "peak_elev_deg": 85.5
-  },
-  {
-   "arc_id": 32,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T02:20:13Z",
-   "end_utc": "2026-12-26T02:27:21Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 83.6
   },
   {
    "arc_id": 91,
@@ -696,17 +736,7 @@
    "peak_elev_deg": 80.6
   },
   {
-   "arc_id": 78,
-   "station": "北航学院路",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T22:21:54Z",
-   "end_utc": "2026-12-26T22:29:03Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 79.7
-  },
-  {
-   "arc_id": 205,
+   "arc_id": 201,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -716,17 +746,7 @@
    "peak_elev_deg": 77.4
   },
   {
-   "arc_id": 2,
-   "station": "澳科大",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T19:02:39Z",
-   "end_utc": "2026-12-26T19:09:43Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 75.0
-  },
-  {
-   "arc_id": 195,
+   "arc_id": 191,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -746,7 +766,7 @@
    "peak_elev_deg": 74.1
   },
   {
-   "arc_id": 196,
+   "arc_id": 192,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -756,7 +776,7 @@
    "peak_elev_deg": 69.8
   },
   {
-   "arc_id": 194,
+   "arc_id": 190,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -766,17 +786,7 @@
    "peak_elev_deg": 69.2
   },
   {
-   "arc_id": 1,
-   "station": "澳科大",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T03:58:24Z",
-   "end_utc": "2026-12-26T04:05:27Z",
-   "duration_min": 7.0,
-   "peak_elev_deg": 64.4
-  },
-  {
-   "arc_id": 164,
+   "arc_id": 161,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -806,7 +816,7 @@
    "peak_elev_deg": 54.6
   },
   {
-   "arc_id": 156,
+   "arc_id": 153,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -816,7 +826,7 @@
    "peak_elev_deg": 53.9
   },
   {
-   "arc_id": 128,
+   "arc_id": 127,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -826,7 +836,7 @@
    "peak_elev_deg": 50.3
   },
   {
-   "arc_id": 117,
+   "arc_id": 116,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -856,7 +866,7 @@
    "peak_elev_deg": 46.4
   },
   {
-   "arc_id": 167,
+   "arc_id": 164,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -866,7 +876,7 @@
    "peak_elev_deg": 43.8
   },
   {
-   "arc_id": 115,
+   "arc_id": 114,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -874,16 +884,6 @@
    "end_utc": "2026-12-27T00:21:08Z",
    "duration_min": 7.6,
    "peak_elev_deg": 42.0
-  },
-  {
-   "arc_id": 34,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T19:05:24Z",
-   "end_utc": "2026-12-26T19:12:08Z",
-   "duration_min": 6.7,
-   "peak_elev_deg": 41.4
   },
   {
    "arc_id": 50,
@@ -906,7 +906,7 @@
    "peak_elev_deg": 34.2
   },
   {
-   "arc_id": 125,
+   "arc_id": 124,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -916,7 +916,7 @@
    "peak_elev_deg": 33.6
   },
   {
-   "arc_id": 168,
+   "arc_id": 165,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -926,7 +926,7 @@
    "peak_elev_deg": 31.7
   },
   {
-   "arc_id": 155,
+   "arc_id": 152,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -936,17 +936,7 @@
    "peak_elev_deg": 31.4
   },
   {
-   "arc_id": 35,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T20:43:51Z",
-   "end_utc": "2026-12-26T20:50:17Z",
-   "duration_min": 6.4,
-   "peak_elev_deg": 31.0
-  },
-  {
-   "arc_id": 138,
+   "arc_id": 137,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -956,7 +946,7 @@
    "peak_elev_deg": 88.6
   },
   {
-   "arc_id": 221,
+   "arc_id": 217,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -966,7 +956,7 @@
    "peak_elev_deg": 88.5
   },
   {
-   "arc_id": 209,
+   "arc_id": 205,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -976,7 +966,7 @@
    "peak_elev_deg": 87.8
   },
   {
-   "arc_id": 139,
+   "arc_id": 138,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -986,7 +976,7 @@
    "peak_elev_deg": 86.2
   },
   {
-   "arc_id": 216,
+   "arc_id": 212,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -996,7 +986,7 @@
    "peak_elev_deg": 85.4
   },
   {
-   "arc_id": 185,
+   "arc_id": 182,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1006,7 +996,7 @@
    "peak_elev_deg": 84.1
   },
   {
-   "arc_id": 215,
+   "arc_id": 211,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1016,7 +1006,7 @@
    "peak_elev_deg": 82.5
   },
   {
-   "arc_id": 210,
+   "arc_id": 206,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1026,7 +1016,7 @@
    "peak_elev_deg": 80.7
   },
   {
-   "arc_id": 220,
+   "arc_id": 216,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1036,7 +1026,7 @@
    "peak_elev_deg": 78.7
   },
   {
-   "arc_id": 199,
+   "arc_id": 195,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1046,7 +1036,7 @@
    "peak_elev_deg": 77.7
   },
   {
-   "arc_id": 200,
+   "arc_id": 196,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1056,7 +1046,7 @@
    "peak_elev_deg": 75.5
   },
   {
-   "arc_id": 158,
+   "arc_id": 155,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1066,7 +1056,7 @@
    "peak_elev_deg": 70.6
   },
   {
-   "arc_id": 133,
+   "arc_id": 132,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1076,7 +1066,7 @@
    "peak_elev_deg": 68.1
   },
   {
-   "arc_id": 179,
+   "arc_id": 176,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1086,7 +1076,7 @@
    "peak_elev_deg": 66.9
   },
   {
-   "arc_id": 142,
+   "arc_id": 141,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1096,7 +1086,7 @@
    "peak_elev_deg": 65.0
   },
   {
-   "arc_id": 135,
+   "arc_id": 134,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1106,7 +1096,7 @@
    "peak_elev_deg": 63.4
   },
   {
-   "arc_id": 201,
+   "arc_id": 197,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1116,7 +1106,7 @@
    "peak_elev_deg": 61.0
   },
   {
-   "arc_id": 173,
+   "arc_id": 170,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1126,7 +1116,7 @@
    "peak_elev_deg": 53.6
   },
   {
-   "arc_id": 181,
+   "arc_id": 178,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1136,7 +1126,7 @@
    "peak_elev_deg": 51.3
   },
   {
-   "arc_id": 219,
+   "arc_id": 215,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1146,7 +1136,7 @@
    "peak_elev_deg": 49.5
   },
   {
-   "arc_id": 170,
+   "arc_id": 167,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1156,7 +1146,7 @@
    "peak_elev_deg": 46.1
   },
   {
-   "arc_id": 130,
+   "arc_id": 129,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1166,7 +1156,7 @@
    "peak_elev_deg": 45.8
   },
   {
-   "arc_id": 211,
+   "arc_id": 207,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1176,7 +1166,7 @@
    "peak_elev_deg": 44.7
   },
   {
-   "arc_id": 214,
+   "arc_id": 210,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1186,7 +1176,7 @@
    "peak_elev_deg": 42.0
   },
   {
-   "arc_id": 162,
+   "arc_id": 159,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1196,7 +1186,7 @@
    "peak_elev_deg": 41.1
   },
   {
-   "arc_id": 175,
+   "arc_id": 172,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1206,7 +1196,7 @@
    "peak_elev_deg": 39.3
   },
   {
-   "arc_id": 176,
+   "arc_id": 173,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1216,7 +1206,7 @@
    "peak_elev_deg": 38.5
   },
   {
-   "arc_id": 123,
+   "arc_id": 122,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1226,7 +1216,7 @@
    "peak_elev_deg": 38.2
   },
   {
-   "arc_id": 217,
+   "arc_id": 213,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1236,7 +1226,7 @@
    "peak_elev_deg": 37.8
   },
   {
-   "arc_id": 161,
+   "arc_id": 158,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1246,7 +1236,7 @@
    "peak_elev_deg": 36.7
   },
   {
-   "arc_id": 122,
+   "arc_id": 121,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1256,7 +1246,7 @@
    "peak_elev_deg": 36.4
   },
   {
-   "arc_id": 208,
+   "arc_id": 204,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1266,7 +1256,7 @@
    "peak_elev_deg": 35.5
   },
   {
-   "arc_id": 182,
+   "arc_id": 179,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1276,7 +1266,7 @@
    "peak_elev_deg": 32.9
   },
   {
-   "arc_id": 222,
+   "arc_id": 218,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1286,7 +1276,7 @@
    "peak_elev_deg": 31.8
   },
   {
-   "arc_id": 120,
+   "arc_id": 119,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1296,7 +1286,7 @@
    "peak_elev_deg": 30.8
   },
   {
-   "arc_id": 169,
+   "arc_id": 166,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1396,17 +1386,7 @@
    "peak_elev_deg": 31.5
   },
   {
-   "arc_id": 187,
-   "station": "北航学院路",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-25T22:44:19Z",
-   "end_utc": "2026-12-25T22:51:23Z",
-   "duration_min": 7.1,
-   "peak_elev_deg": 29.9
-  },
-  {
-   "arc_id": 119,
+   "arc_id": 118,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1416,7 +1396,7 @@
    "peak_elev_deg": 29.8
   },
   {
-   "arc_id": 203,
+   "arc_id": 199,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1436,7 +1416,7 @@
    "peak_elev_deg": 29.0
   },
   {
-   "arc_id": 126,
+   "arc_id": 125,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1466,7 +1446,7 @@
    "peak_elev_deg": 27.6
   },
   {
-   "arc_id": 149,
+   "arc_id": 146,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1486,7 +1466,7 @@
    "peak_elev_deg": 27.4
   },
   {
-   "arc_id": 147,
+   "arc_id": 144,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1536,7 +1516,7 @@
    "peak_elev_deg": 26.4
   },
   {
-   "arc_id": 245,
+   "arc_id": 240,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1556,7 +1536,7 @@
    "peak_elev_deg": 25.2
   },
   {
-   "arc_id": 121,
+   "arc_id": 120,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1566,7 +1546,7 @@
    "peak_elev_deg": 25.0
   },
   {
-   "arc_id": 192,
+   "arc_id": 188,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1576,7 +1556,7 @@
    "peak_elev_deg": 25.0
   },
   {
-   "arc_id": 198,
+   "arc_id": 194,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1586,7 +1566,7 @@
    "peak_elev_deg": 24.9
   },
   {
-   "arc_id": 174,
+   "arc_id": 171,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1596,13 +1576,23 @@
    "peak_elev_deg": 24.6
   },
   {
-   "arc_id": 153,
+   "arc_id": 150,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
    "start_utc": "2026-12-27T17:19:06Z",
    "end_utc": "2026-12-27T17:25:50Z",
    "duration_min": 6.7,
+   "peak_elev_deg": 24.4
+  },
+  {
+   "arc_id": 109,
+   "station": "北航学院路",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T23:17:07Z",
+   "end_utc": "2027-01-01T23:23:01Z",
+   "duration_min": 5.9,
    "peak_elev_deg": 24.4
   },
   {
@@ -1636,7 +1626,7 @@
    "peak_elev_deg": 24.0
   },
   {
-   "arc_id": 184,
+   "arc_id": 181,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1646,7 +1636,7 @@
    "peak_elev_deg": 23.9
   },
   {
-   "arc_id": 114,
+   "arc_id": 113,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1656,7 +1646,7 @@
    "peak_elev_deg": 23.9
   },
   {
-   "arc_id": 274,
+   "arc_id": 269,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1666,7 +1656,7 @@
    "peak_elev_deg": 23.7
   },
   {
-   "arc_id": 163,
+   "arc_id": 160,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1676,17 +1666,7 @@
    "peak_elev_deg": 23.6
   },
   {
-   "arc_id": 242,
-   "station": "北航杭州",
-   "satellite": "北航亚太一号",
-   "norad": "49316",
-   "start_utc": "2026-12-25T22:19:42Z",
-   "end_utc": "2026-12-25T22:25:44Z",
-   "duration_min": 6.0,
-   "peak_elev_deg": 23.4
-  },
-  {
-   "arc_id": 261,
+   "arc_id": 256,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1696,7 +1676,7 @@
    "peak_elev_deg": 23.4
   },
   {
-   "arc_id": 131,
+   "arc_id": 130,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1706,7 +1686,7 @@
    "peak_elev_deg": 23.2
   },
   {
-   "arc_id": 235,
+   "arc_id": 230,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1716,7 +1696,7 @@
    "peak_elev_deg": 23.1
   },
   {
-   "arc_id": 124,
+   "arc_id": 123,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1726,27 +1706,27 @@
    "peak_elev_deg": 23.0
   },
   {
-   "arc_id": 254,
+   "arc_id": 249,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-30T21:00:18Z",
+   "start_utc": "2026-12-30T21:00:17Z",
    "end_utc": "2026-12-30T21:06:12Z",
    "duration_min": 5.9,
    "peak_elev_deg": 23.0
   },
   {
-   "arc_id": 280,
+   "arc_id": 275,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2027-01-01T09:52:04Z",
+   "start_utc": "2027-01-01T09:52:03Z",
    "end_utc": "2027-01-01T09:58:01Z",
    "duration_min": 6.0,
    "peak_elev_deg": 22.7
   },
   {
-   "arc_id": 224,
+   "arc_id": 219,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1756,7 +1736,7 @@
    "peak_elev_deg": 22.7
   },
   {
-   "arc_id": 159,
+   "arc_id": 156,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1776,12 +1756,12 @@
    "peak_elev_deg": 22.2
   },
   {
-   "arc_id": 240,
+   "arc_id": 235,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2027-01-01T09:56:54Z",
-   "end_utc": "2027-01-01T10:02:45Z",
+   "start_utc": "2027-01-01T09:56:53Z",
+   "end_utc": "2027-01-01T10:02:44Z",
    "duration_min": 5.8,
    "peak_elev_deg": 21.8
   },
@@ -1796,7 +1776,7 @@
    "peak_elev_deg": 21.8
   },
   {
-   "arc_id": 178,
+   "arc_id": 175,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1816,17 +1796,17 @@
    "peak_elev_deg": 21.5
   },
   {
-   "arc_id": 281,
+   "arc_id": 276,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2027-01-01T11:26:04Z",
-   "end_utc": "2027-01-01T11:31:47Z",
+   "start_utc": "2027-01-01T11:26:03Z",
+   "end_utc": "2027-01-01T11:31:46Z",
    "duration_min": 5.7,
    "peak_elev_deg": 21.4
   },
   {
-   "arc_id": 249,
+   "arc_id": 244,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1856,7 +1836,7 @@
    "peak_elev_deg": 21.0
   },
   {
-   "arc_id": 197,
+   "arc_id": 193,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1866,7 +1846,7 @@
    "peak_elev_deg": 20.8
   },
   {
-   "arc_id": 193,
+   "arc_id": 189,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1876,27 +1856,17 @@
    "peak_elev_deg": 20.7
   },
   {
-   "arc_id": 31,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-26T00:42:26Z",
-   "end_utc": "2026-12-26T00:47:58Z",
-   "duration_min": 5.5,
-   "peak_elev_deg": 20.7
-  },
-  {
-   "arc_id": 228,
+   "arc_id": 223,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-27T11:16:29Z",
+   "start_utc": "2026-12-27T11:16:28Z",
    "end_utc": "2026-12-27T11:22:04Z",
    "duration_min": 5.6,
    "peak_elev_deg": 20.6
   },
   {
-   "arc_id": 165,
+   "arc_id": 162,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1906,7 +1876,7 @@
    "peak_elev_deg": 20.5
   },
   {
-   "arc_id": 262,
+   "arc_id": 257,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1916,12 +1886,12 @@
    "peak_elev_deg": 20.5
   },
   {
-   "arc_id": 231,
+   "arc_id": 226,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-28T21:30:28Z",
-   "end_utc": "2026-12-28T21:36:03Z",
+   "end_utc": "2026-12-28T21:36:02Z",
    "duration_min": 5.6,
    "peak_elev_deg": 20.4
   },
@@ -1936,7 +1906,7 @@
    "peak_elev_deg": 20.4
   },
   {
-   "arc_id": 275,
+   "arc_id": 270,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -1956,7 +1926,7 @@
    "peak_elev_deg": 20.2
   },
   {
-   "arc_id": 172,
+   "arc_id": 169,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -1986,16 +1956,6 @@
    "peak_elev_deg": 19.6
   },
   {
-   "arc_id": 109,
-   "station": "澳科大",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-25T22:46:38Z",
-   "end_utc": "2026-12-25T22:52:34Z",
-   "duration_min": 5.9,
-   "peak_elev_deg": 19.5
-  },
-  {
    "arc_id": 60,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01A",
@@ -2006,7 +1966,7 @@
    "peak_elev_deg": 19.4
   },
   {
-   "arc_id": 171,
+   "arc_id": 168,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2016,7 +1976,7 @@
    "peak_elev_deg": 19.3
   },
   {
-   "arc_id": 180,
+   "arc_id": 177,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2026,7 +1986,7 @@
    "peak_elev_deg": 19.1
   },
   {
-   "arc_id": 136,
+   "arc_id": 135,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2036,7 +1996,7 @@
    "peak_elev_deg": 19.0
   },
   {
-   "arc_id": 116,
+   "arc_id": 115,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2066,7 +2026,7 @@
    "peak_elev_deg": 18.7
   },
   {
-   "arc_id": 177,
+   "arc_id": 174,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2076,7 +2036,7 @@
    "peak_elev_deg": 18.4
   },
   {
-   "arc_id": 141,
+   "arc_id": 140,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2086,7 +2046,7 @@
    "peak_elev_deg": 18.4
   },
   {
-   "arc_id": 157,
+   "arc_id": 154,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2096,7 +2056,7 @@
    "peak_elev_deg": 18.3
   },
   {
-   "arc_id": 160,
+   "arc_id": 157,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2106,7 +2066,7 @@
    "peak_elev_deg": 18.1
   },
   {
-   "arc_id": 183,
+   "arc_id": 180,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2116,7 +2076,7 @@
    "peak_elev_deg": 17.9
   },
   {
-   "arc_id": 154,
+   "arc_id": 151,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2124,6 +2084,16 @@
    "end_utc": "2026-12-27T19:06:19Z",
    "duration_min": 5.6,
    "peak_elev_deg": 17.7
+  },
+  {
+   "arc_id": 30,
+   "station": "澳科大",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-01T23:19:21Z",
+   "end_utc": "2027-01-01T23:24:19Z",
+   "duration_min": 5.0,
+   "peak_elev_deg": 17.6
   },
   {
    "arc_id": 43,
@@ -2136,7 +2106,7 @@
    "peak_elev_deg": 17.3
   },
   {
-   "arc_id": 129,
+   "arc_id": 128,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2156,7 +2126,7 @@
    "peak_elev_deg": 17.2
   },
   {
-   "arc_id": 202,
+   "arc_id": 198,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2166,7 +2136,7 @@
    "peak_elev_deg": 17.1
   },
   {
-   "arc_id": 188,
+   "arc_id": 184,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2206,7 +2176,7 @@
    "peak_elev_deg": 16.4
   },
   {
-   "arc_id": 248,
+   "arc_id": 243,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2236,7 +2206,7 @@
    "peak_elev_deg": 16.2
   },
   {
-   "arc_id": 140,
+   "arc_id": 139,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2256,7 +2226,7 @@
    "peak_elev_deg": 15.4
   },
   {
-   "arc_id": 137,
+   "arc_id": 136,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2266,7 +2236,7 @@
    "peak_elev_deg": 15.2
   },
   {
-   "arc_id": 265,
+   "arc_id": 260,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2296,12 +2266,12 @@
    "peak_elev_deg": 15.0
   },
   {
-   "arc_id": 255,
+   "arc_id": 250,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
    "start_utc": "2026-12-30T22:34:59Z",
-   "end_utc": "2026-12-30T22:39:20Z",
+   "end_utc": "2026-12-30T22:39:19Z",
    "duration_min": 4.3,
    "peak_elev_deg": 14.9
   },
@@ -2316,23 +2286,13 @@
    "peak_elev_deg": 14.8
   },
   {
-   "arc_id": 186,
+   "arc_id": 183,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
    "start_utc": "2027-01-01T21:19:21Z",
    "end_utc": "2027-01-01T21:23:54Z",
    "duration_min": 4.5,
-   "peak_elev_deg": 14.7
-  },
-  {
-   "arc_id": 30,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01A",
-   "norad": "56731",
-   "start_utc": "2026-12-25T23:04:00Z",
-   "end_utc": "2026-12-25T23:08:11Z",
-   "duration_min": 4.2,
    "peak_elev_deg": 14.7
   },
   {
@@ -2376,7 +2336,7 @@
    "peak_elev_deg": 14.4
   },
   {
-   "arc_id": 277,
+   "arc_id": 272,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2396,7 +2356,7 @@
    "peak_elev_deg": 14.1
   },
   {
-   "arc_id": 151,
+   "arc_id": 148,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2406,7 +2366,7 @@
    "peak_elev_deg": 14.0
   },
   {
-   "arc_id": 111,
+   "arc_id": 110,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2426,17 +2386,17 @@
    "peak_elev_deg": 13.8
   },
   {
-   "arc_id": 232,
+   "arc_id": 227,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-28T23:05:09Z",
+   "start_utc": "2026-12-28T23:05:08Z",
    "end_utc": "2026-12-28T23:09:02Z",
    "duration_min": 3.9,
    "peak_elev_deg": 13.7
   },
   {
-   "arc_id": 227,
+   "arc_id": 222,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2444,16 +2404,6 @@
    "end_utc": "2026-12-27T09:47:19Z",
    "duration_min": 3.8,
    "peak_elev_deg": 13.5
-  },
-  {
-   "arc_id": 144,
-   "station": "北航杭州",
-   "satellite": "澳门科学一号 01B",
-   "norad": "56732",
-   "start_utc": "2026-12-26T00:27:39Z",
-   "end_utc": "2026-12-26T00:31:37Z",
-   "duration_min": 4.0,
-   "peak_elev_deg": 13.4
   },
   {
    "arc_id": 105,
@@ -2466,7 +2416,7 @@
    "peak_elev_deg": 13.4
   },
   {
-   "arc_id": 246,
+   "arc_id": 241,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2476,17 +2426,17 @@
    "peak_elev_deg": 13.3
   },
   {
-   "arc_id": 241,
+   "arc_id": 236,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2027-01-01T11:31:45Z",
-   "end_utc": "2027-01-01T11:35:19Z",
+   "start_utc": "2027-01-01T11:31:44Z",
+   "end_utc": "2027-01-01T11:35:18Z",
    "duration_min": 3.6,
    "peak_elev_deg": 13.1
   },
   {
-   "arc_id": 218,
+   "arc_id": 214,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2496,17 +2446,17 @@
    "peak_elev_deg": 13.0
   },
   {
-   "arc_id": 272,
+   "arc_id": 267,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2026-12-29T22:54:03Z",
-   "end_utc": "2026-12-29T22:57:37Z",
+   "start_utc": "2026-12-29T22:54:02Z",
+   "end_utc": "2026-12-29T22:57:36Z",
    "duration_min": 3.6,
    "peak_elev_deg": 13.0
   },
   {
-   "arc_id": 132,
+   "arc_id": 131,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2526,7 +2476,7 @@
    "peak_elev_deg": 12.7
   },
   {
-   "arc_id": 134,
+   "arc_id": 133,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2546,7 +2496,7 @@
    "peak_elev_deg": 12.4
   },
   {
-   "arc_id": 113,
+   "arc_id": 112,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2556,7 +2506,7 @@
    "peak_elev_deg": 12.3
   },
   {
-   "arc_id": 225,
+   "arc_id": 220,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2566,7 +2516,7 @@
    "peak_elev_deg": 12.3
   },
   {
-   "arc_id": 234,
+   "arc_id": 229,
    "station": "澳科大",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2576,7 +2526,7 @@
    "peak_elev_deg": 12.2
   },
   {
-   "arc_id": 212,
+   "arc_id": 208,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2606,7 +2556,7 @@
    "peak_elev_deg": 10.9
   },
   {
-   "arc_id": 263,
+   "arc_id": 258,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
@@ -2626,7 +2576,7 @@
    "peak_elev_deg": 10.8
   },
   {
-   "arc_id": 127,
+   "arc_id": 126,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2646,7 +2596,7 @@
    "peak_elev_deg": 10.6
   },
   {
-   "arc_id": 145,
+   "arc_id": 142,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2666,7 +2616,7 @@
    "peak_elev_deg": 10.4
   },
   {
-   "arc_id": 118,
+   "arc_id": 117,
    "station": "澳科大",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2676,17 +2626,17 @@
    "peak_elev_deg": 10.3
   },
   {
-   "arc_id": 282,
+   "arc_id": 277,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
    "norad": "49316",
-   "start_utc": "2027-01-01T20:33:43Z",
-   "end_utc": "2027-01-01T20:34:53Z",
+   "start_utc": "2027-01-01T20:33:42Z",
+   "end_utc": "2027-01-01T20:34:52Z",
    "duration_min": 1.2,
    "peak_elev_deg": 10.3
   },
   {
-   "arc_id": 213,
+   "arc_id": 209,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "norad": "56732",
@@ -2704,6 +2654,16 @@
    "end_utc": "2027-01-01T18:23:30Z",
    "duration_min": 0.8,
    "peak_elev_deg": 10.1
+  },
+  {
+   "arc_id": 75,
+   "station": "北航杭州",
+   "satellite": "澳门科学一号 01A",
+   "norad": "56731",
+   "start_utc": "2027-01-02T00:59:32Z",
+   "end_utc": "2027-01-02T01:00:17Z",
+   "duration_min": 0.8,
+   "peak_elev_deg": 10.1
   }
  ],
  "unassigned": [
@@ -2715,12 +2675,24 @@
    "end_utc": "2026-12-31T22:25:39Z",
    "duration_min": 7.1,
    "peak_elev_deg": 72.6,
-   "blocked_by": 279,
+   "blocked_by": 274,
    "conflict_type": "overlap",
-   "reason": "与已分配的弧段 #279（北航学院路 北京 01-01 06:20 起，6.6 分钟，峰值 31.3°）在同一根天线上时间重叠 5.2 分钟"
+   "reason": "与已分配的弧段 #274（北航学院路 北京 01-01 06:20 起，6.6 分钟，峰值 31.3°）在同一根天线上时间重叠 5.2 分钟"
   },
   {
-   "arc_id": 206,
+   "arc_id": 77,
+   "station": "北航学院路",
+   "satellite": "澳门科学一号 01A",
+   "start_utc": "2026-12-26T20:43:57Z",
+   "end_utc": "2026-12-26T20:50:41Z",
+   "duration_min": 6.7,
+   "peak_elev_deg": 40.7,
+   "blocked_by": 187,
+   "conflict_type": "gap",
+   "reason": "与已分配的弧段 #187（北航学院路 北京 12-27 04:51 起，8.1 分钟，峰值 78.4°）间隔仅 0.7 分钟，不足天线切换所需的 2 分钟"
+  },
+  {
+   "arc_id": 202,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "start_utc": "2026-12-29T20:13:45Z",
@@ -2732,18 +2704,6 @@
    "reason": "与已分配的弧段 #91（北航学院路 北京 12-30 04:21 起，7.1 分钟，峰值 80.6°）间隔仅 0.4 分钟，不足天线切换所需的 2 分钟"
   },
   {
-   "arc_id": 77,
-   "station": "北航学院路",
-   "satellite": "澳门科学一号 01A",
-   "start_utc": "2026-12-26T20:43:57Z",
-   "end_utc": "2026-12-26T20:50:41Z",
-   "duration_min": 6.7,
-   "peak_elev_deg": 40.7,
-   "blocked_by": 191,
-   "conflict_type": "gap",
-   "reason": "与已分配的弧段 #191（北航学院路 北京 12-27 04:51 起，8.1 分钟，峰值 78.4°）间隔仅 0.7 分钟，不足天线切换所需的 2 分钟"
-  },
-  {
    "arc_id": 82,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01A",
@@ -2751,15 +2711,15 @@
    "end_utc": "2026-12-27T21:49:04Z",
    "duration_min": 7.1,
    "peak_elev_deg": 84.9,
-   "blocked_by": 267,
+   "blocked_by": 262,
    "conflict_type": "gap",
-   "reason": "与已分配的弧段 #267（北航学院路 北京 12-28 05:49 起，7.4 分钟，峰值 82.2°）间隔仅 0.7 分钟，不足天线切换所需的 2 分钟"
+   "reason": "与已分配的弧段 #262（北航学院路 北京 12-28 05:49 起，7.4 分钟，峰值 82.2°）间隔仅 0.7 分钟，不足天线切换所需的 2 分钟"
   },
   {
-   "arc_id": 258,
+   "arc_id": 253,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
-   "start_utc": "2026-12-31T22:18:07Z",
+   "start_utc": "2026-12-31T22:18:06Z",
    "end_utc": "2026-12-31T22:24:13Z",
    "duration_min": 6.1,
    "peak_elev_deg": 24.3,
@@ -2768,7 +2728,7 @@
    "reason": "与已分配的弧段 #68（北航杭州 北京 01-01 06:20 起，6 分钟，峰值 25.2°）在同一根天线上时间重叠 3.6 分钟"
   },
   {
-   "arc_id": 166,
+   "arc_id": 163,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "start_utc": "2026-12-29T18:35:44Z",
@@ -2787,12 +2747,12 @@
    "end_utc": "2026-12-29T20:28:15Z",
    "duration_min": 5.0,
    "peak_elev_deg": 17.8,
-   "blocked_by": 167,
+   "blocked_by": 164,
    "conflict_type": "overlap",
-   "reason": "与已分配的弧段 #167（北航杭州 北京 12-30 04:15 起，7.7 分钟，峰值 43.8°）在同一根天线上时间重叠 0.1 分钟"
+   "reason": "与已分配的弧段 #164（北航杭州 北京 12-30 04:15 起，7.7 分钟，峰值 43.8°）在同一根天线上时间重叠 0.1 分钟"
   },
   {
-   "arc_id": 148,
+   "arc_id": 145,
    "station": "北航杭州",
    "satellite": "澳门科学一号 01B",
    "start_utc": "2026-12-26T19:13:10Z",
@@ -2804,11 +2764,11 @@
    "reason": "与已分配的弧段 #34（北航杭州 北京 12-27 03:05 起，6.7 分钟，峰值 41.4°）间隔仅 1.0 分钟，不足天线切换所需的 2 分钟"
   },
   {
-   "arc_id": 278,
+   "arc_id": 273,
    "station": "北航学院路",
    "satellite": "北航亚太一号",
-   "start_utc": "2026-12-31T20:47:48Z",
-   "end_utc": "2026-12-31T20:52:20Z",
+   "start_utc": "2026-12-31T20:47:47Z",
+   "end_utc": "2026-12-31T20:52:19Z",
    "duration_min": 4.5,
    "peak_elev_deg": 15.8,
    "blocked_by": 102,
@@ -2823,9 +2783,9 @@
    "end_utc": "2026-12-27T21:48:10Z",
    "duration_min": 4.5,
    "peak_elev_deg": 15.7,
-   "blocked_by": 247,
+   "blocked_by": 242,
    "conflict_type": "overlap",
-   "reason": "与已分配的弧段 #247（北航杭州 北京 12-28 05:47 起，7.4 分钟，峰值 69.3°）在同一根天线上时间重叠 1.0 分钟"
+   "reason": "与已分配的弧段 #242（北航杭州 北京 12-28 05:47 起，7.4 分钟，峰值 69.3°）在同一根天线上时间重叠 1.0 分钟"
   },
   {
    "arc_id": 55,
@@ -2835,15 +2795,15 @@
    "end_utc": "2026-12-29T22:07:05Z",
    "duration_min": 4.4,
    "peak_elev_deg": 15.4,
-   "blocked_by": 168,
+   "blocked_by": 165,
    "conflict_type": "overlap",
-   "reason": "与已分配的弧段 #168（北航杭州 北京 12-30 05:55 起，7.2 分钟，峰值 31.7°）在同一根天线上时间重叠 0.5 分钟"
+   "reason": "与已分配的弧段 #165（北航杭州 北京 12-30 05:55 起，7.2 分钟，峰值 31.7°）在同一根天线上时间重叠 0.5 分钟"
   },
   {
-   "arc_id": 257,
+   "arc_id": 252,
    "station": "北航杭州",
    "satellite": "北航亚太一号",
-   "start_utc": "2026-12-31T20:45:24Z",
+   "start_utc": "2026-12-31T20:45:23Z",
    "end_utc": "2026-12-31T20:49:29Z",
    "duration_min": 4.1,
    "peak_elev_deg": 14.4,
@@ -2852,7 +2812,7 @@
    "reason": "与已分配的弧段 #67（北航杭州 北京 01-01 04:42 起，4.1 分钟，峰值 14.5°）在同一根天线上时间重叠 1.3 分钟"
   },
   {
-   "arc_id": 207,
+   "arc_id": 203,
    "station": "北航学院路",
    "satellite": "澳门科学一号 01B",
    "start_utc": "2026-12-29T21:55:10Z",
@@ -2866,33 +2826,33 @@
  ],
  "metrics": {
   "score_rule": "demand_rare",
-  "assigned_count": 270,
+  "assigned_count": 266,
   "unassigned_count": 13,
-  "total_min": 1671.8,
-  "available_min": 1744.8,
-  "antenna_util": 0.9582,
-  "demand_satisfied": 24,
-  "demand_total": 24,
+  "total_min": 1642.1,
+  "available_min": 1715.1,
+  "antenna_util": 0.9574,
+  "demand_satisfied": 22,
+  "demand_total": 22,
   "demand_rate": 1.0,
-  "demand_upper_bound": 24,
+  "demand_upper_bound": 22,
   "feasibility": {
    "tasks_without_candidate_arc": [],
    "unique_candidate_clashes": [],
    "unique_candidate_min_losses": 0,
-   "demand_upper_bound": 24
+   "demand_upper_bound": 22
   },
   "by_station": {
-   "北航杭州": {
-    "assigned": 99,
-    "min": 617.6
-   },
-   "北航学院路": {
-    "assigned": 88,
-    "min": 570.0
-   },
    "澳科大": {
     "assigned": 83,
-    "min": 484.2
+    "min": 482.2
+   },
+   "北航学院路": {
+    "assigned": 86,
+    "min": 555.1
+   },
+   "北航杭州": {
+    "assigned": 97,
+    "min": 604.8
    }
   }
  },
@@ -2901,33 +2861,33 @@
   "peak_elev": {
    "metrics": {
     "score_rule": "peak_elev",
-    "assigned_count": 270,
+    "assigned_count": 266,
     "unassigned_count": 13,
-    "total_min": 1672.0,
-    "available_min": 1744.8,
-    "antenna_util": 0.9583,
-    "demand_satisfied": 24,
-    "demand_total": 24,
+    "total_min": 1642.3,
+    "available_min": 1715.1,
+    "antenna_util": 0.9576,
+    "demand_satisfied": 22,
+    "demand_total": 22,
     "demand_rate": 1.0,
-    "demand_upper_bound": 24,
+    "demand_upper_bound": 22,
     "feasibility": {
      "tasks_without_candidate_arc": [],
      "unique_candidate_clashes": [],
      "unique_candidate_min_losses": 0,
-     "demand_upper_bound": 24
+     "demand_upper_bound": 22
     },
     "by_station": {
-     "北航杭州": {
-      "assigned": 99,
-      "min": 617.6
-     },
      "澳科大": {
       "assigned": 83,
-      "min": 484.2
+      "min": 482.2
      },
      "北航学院路": {
-      "assigned": 88,
-      "min": 570.2
+      "assigned": 86,
+      "min": 555.3
+     },
+     "北航杭州": {
+      "assigned": 97,
+      "min": 604.8
      }
     }
    },
@@ -3073,9 +3033,9 @@
     142,
     143,
     144,
-    145,
     146,
     147,
+    148,
     149,
     150,
     151,
@@ -3090,9 +3050,9 @@
     160,
     161,
     162,
-    163,
     164,
     165,
+    166,
     167,
     168,
     169,
@@ -3128,10 +3088,10 @@
     199,
     200,
     201,
-    202,
-    203,
     204,
     205,
+    206,
+    207,
     208,
     209,
     210,
@@ -3176,65 +3136,61 @@
     249,
     250,
     251,
-    252,
-    253,
     254,
     255,
     256,
+    257,
+    258,
     259,
     260,
     261,
-    262,
     263,
     264,
     265,
     266,
+    267,
     268,
     269,
     270,
     271,
     272,
-    273,
-    274,
     275,
     276,
     277,
-    280,
-    281,
-    282
+    278
    ],
    "demand_gaps": []
   },
   "dur_per_conflict": {
    "metrics": {
     "score_rule": "dur_per_conflict",
-    "assigned_count": 270,
+    "assigned_count": 266,
     "unassigned_count": 13,
-    "total_min": 1673.2,
-    "available_min": 1744.8,
-    "antenna_util": 0.959,
-    "demand_satisfied": 24,
-    "demand_total": 24,
+    "total_min": 1643.5,
+    "available_min": 1715.1,
+    "antenna_util": 0.9583,
+    "demand_satisfied": 22,
+    "demand_total": 22,
     "demand_rate": 1.0,
-    "demand_upper_bound": 24,
+    "demand_upper_bound": 22,
     "feasibility": {
      "tasks_without_candidate_arc": [],
      "unique_candidate_clashes": [],
      "unique_candidate_min_losses": 0,
-     "demand_upper_bound": 24
+     "demand_upper_bound": 22
     },
     "by_station": {
      "澳科大": {
       "assigned": 83,
-      "min": 484.2
+      "min": 482.2
      },
      "北航学院路": {
-      "assigned": 88,
-      "min": 571.3
+      "assigned": 86,
+      "min": 556.4
      },
      "北航杭州": {
-      "assigned": 99,
-      "min": 617.7
+      "assigned": 97,
+      "min": 604.9
      }
     }
    },
@@ -3377,9 +3333,9 @@
     142,
     143,
     144,
-    145,
     146,
     147,
+    148,
     149,
     150,
     151,
@@ -3394,9 +3350,9 @@
     160,
     161,
     162,
-    163,
     164,
     165,
+    166,
     167,
     168,
     169,
@@ -3433,10 +3389,10 @@
     200,
     201,
     202,
-    203,
     204,
     205,
     206,
+    207,
     208,
     209,
     210,
@@ -3481,11 +3437,11 @@
     249,
     250,
     251,
-    252,
     253,
     254,
     255,
     256,
+    257,
     258,
     259,
     260,
@@ -3501,47 +3457,43 @@
     270,
     271,
     272,
-    273,
-    274,
     275,
     276,
     277,
-    280,
-    281,
-    282
+    278
    ],
    "demand_gaps": []
   },
   "demand_rare": {
    "metrics": {
     "score_rule": "demand_rare",
-    "assigned_count": 270,
+    "assigned_count": 266,
     "unassigned_count": 13,
-    "total_min": 1671.8,
-    "available_min": 1744.8,
-    "antenna_util": 0.9582,
-    "demand_satisfied": 24,
-    "demand_total": 24,
+    "total_min": 1642.1,
+    "available_min": 1715.1,
+    "antenna_util": 0.9574,
+    "demand_satisfied": 22,
+    "demand_total": 22,
     "demand_rate": 1.0,
-    "demand_upper_bound": 24,
+    "demand_upper_bound": 22,
     "feasibility": {
      "tasks_without_candidate_arc": [],
      "unique_candidate_clashes": [],
      "unique_candidate_min_losses": 0,
-     "demand_upper_bound": 24
+     "demand_upper_bound": 22
     },
     "by_station": {
-     "北航杭州": {
-      "assigned": 99,
-      "min": 617.6
-     },
-     "北航学院路": {
-      "assigned": 88,
-      "min": 570.0
-     },
      "澳科大": {
       "assigned": 83,
-      "min": 484.2
+      "min": 482.2
+     },
+     "北航学院路": {
+      "assigned": 86,
+      "min": 555.1
+     },
+     "北航杭州": {
+      "assigned": 97,
+      "min": 604.8
      }
     }
    },
@@ -3685,9 +3637,9 @@
     142,
     143,
     144,
-    145,
     146,
     147,
+    148,
     149,
     150,
     151,
@@ -3702,9 +3654,9 @@
     160,
     161,
     162,
-    163,
     164,
     165,
+    166,
     167,
     168,
     169,
@@ -3740,10 +3692,10 @@
     199,
     200,
     201,
-    202,
-    203,
     204,
     205,
+    206,
+    207,
     208,
     209,
     210,
@@ -3788,11 +3740,11 @@
     249,
     250,
     251,
-    252,
-    253,
     254,
     255,
     256,
+    257,
+    258,
     259,
     260,
     261,
@@ -3807,15 +3759,11 @@
     270,
     271,
     272,
-    273,
     274,
     275,
     276,
     277,
-    279,
-    280,
-    281,
-    282
+    278
    ],
    "demand_gaps": []
   }
@@ -3830,97 +3778,97 @@
   "metrics_by_rule": {
    "peak_elev": {
     "score_rule": "peak_elev",
-    "assigned_count": 270,
+    "assigned_count": 266,
     "unassigned_count": 13,
-    "total_min": 1672.0,
-    "available_min": 1744.8,
-    "antenna_util": 0.9583,
-    "demand_satisfied": 24,
-    "demand_total": 24,
+    "total_min": 1642.3,
+    "available_min": 1715.1,
+    "antenna_util": 0.9576,
+    "demand_satisfied": 22,
+    "demand_total": 22,
     "demand_rate": 1.0,
-    "demand_upper_bound": 24,
+    "demand_upper_bound": 22,
     "feasibility": {
      "tasks_without_candidate_arc": [],
      "unique_candidate_clashes": [],
      "unique_candidate_min_losses": 0,
-     "demand_upper_bound": 24
+     "demand_upper_bound": 22
     },
     "by_station": {
-     "北航杭州": {
-      "assigned": 99,
-      "min": 617.6
-     },
      "澳科大": {
       "assigned": 83,
-      "min": 484.2
+      "min": 482.2
      },
      "北航学院路": {
-      "assigned": 88,
-      "min": 570.2
+      "assigned": 86,
+      "min": 555.3
+     },
+     "北航杭州": {
+      "assigned": 97,
+      "min": 604.8
      }
     }
    },
    "dur_per_conflict": {
     "score_rule": "dur_per_conflict",
-    "assigned_count": 270,
+    "assigned_count": 266,
     "unassigned_count": 13,
-    "total_min": 1673.2,
-    "available_min": 1744.8,
-    "antenna_util": 0.959,
-    "demand_satisfied": 24,
-    "demand_total": 24,
+    "total_min": 1643.5,
+    "available_min": 1715.1,
+    "antenna_util": 0.9583,
+    "demand_satisfied": 22,
+    "demand_total": 22,
     "demand_rate": 1.0,
-    "demand_upper_bound": 24,
+    "demand_upper_bound": 22,
     "feasibility": {
      "tasks_without_candidate_arc": [],
      "unique_candidate_clashes": [],
      "unique_candidate_min_losses": 0,
-     "demand_upper_bound": 24
+     "demand_upper_bound": 22
     },
     "by_station": {
      "澳科大": {
       "assigned": 83,
-      "min": 484.2
+      "min": 482.2
      },
      "北航学院路": {
-      "assigned": 88,
-      "min": 571.3
+      "assigned": 86,
+      "min": 556.4
      },
      "北航杭州": {
-      "assigned": 99,
-      "min": 617.7
+      "assigned": 97,
+      "min": 604.9
      }
     }
    },
    "demand_rare": {
     "score_rule": "demand_rare",
-    "assigned_count": 270,
+    "assigned_count": 266,
     "unassigned_count": 13,
-    "total_min": 1671.8,
-    "available_min": 1744.8,
-    "antenna_util": 0.9582,
-    "demand_satisfied": 24,
-    "demand_total": 24,
+    "total_min": 1642.1,
+    "available_min": 1715.1,
+    "antenna_util": 0.9574,
+    "demand_satisfied": 22,
+    "demand_total": 22,
     "demand_rate": 1.0,
-    "demand_upper_bound": 24,
+    "demand_upper_bound": 22,
     "feasibility": {
      "tasks_without_candidate_arc": [],
      "unique_candidate_clashes": [],
      "unique_candidate_min_losses": 0,
-     "demand_upper_bound": 24
+     "demand_upper_bound": 22
     },
     "by_station": {
-     "北航杭州": {
-      "assigned": 99,
-      "min": 617.6
-     },
-     "北航学院路": {
-      "assigned": 88,
-      "min": 570.0
-     },
      "澳科大": {
       "assigned": 83,
-      "min": 484.2
+      "min": 482.2
+     },
+     "北航学院路": {
+      "assigned": 86,
+      "min": 555.1
+     },
+     "北航杭州": {
+      "assigned": 97,
+      "min": 604.8
      }
     }
    }
@@ -3929,16 +3877,16 @@
    "peak_elev": [
     82,
     103,
-    267,
-    279
+    262,
+    274
    ],
    "dur_per_conflict": [
     68,
     91,
     103,
-    206,
-    258,
-    279
+    202,
+    253,
+    274
    ]
   }
  }
